@@ -880,5 +880,38 @@
         "白天"
       ]
     }
+  },
+  "2026-11-29": {
+    "date": "2026-11-29",
+    "quote": {
+      "english": "The quiet of late autumn heals loud days.",
+      "chinese": "深秋的安静，能治愈喧闹的日子。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/3ac5f134e8ca27ae895e29b815c2187e.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png"
+    },
+    "bing": {
+      "title": "掠过海面",
+      "story": "俯瞰挪威特罗姆瑟的索马若伊大桥",
+      "author": "© Roberto Moiola/Sysaworld/Getty Images",
+      "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "为你深情点兵将，金戈铁马上战场。",
+      "from": "回马枪",
+      "from_who": "郭高见",
+      "category": "其他"
+    },
+    "poem": {
+      "title": "送毛伯温",
+      "dynasty": "明代",
+      "author": "朱厚熜",
+      "content": "大将南征胆气豪，腰横秋水雁翎刀。\n风吹鼍鼓山河动，电闪旌旗日月高。\n天上麒麟原有种，穴中蝼蚁岂能逃。\n太平待诏归来日，朕与先生解战袍。",
+      "summary": "大将南征胆气豪，腰横秋水雁翎刀。",
+      "tags": [
+        "秋"
+      ]
+    }
   }
 }

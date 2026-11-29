@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **370** 天 · 每日一句 **358** 篇 · 每日一言 **370** 条 · 每日诗词 **368** 首 · 必应壁纸 **53** 张  
+> 📊 累计打卡 **371** 天 · 每日一句 **359** 篇 · 每日一言 **371** 条 · 每日诗词 **369** 首 · 必应壁纸 **54** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-11** | 28 天 | 20 篇 | 28 条 | 28 首 | 28 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
+| **2026-11** | 29 天 | 21 篇 | 29 条 | 29 首 | 29 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
 | **2026-08** | 31 天 | 31 篇 | 31 条 | 31 首 | 0 张 | [📂 查看 2026-08 归档](archives/2026-08.md) |
@@ -24,7 +24,68 @@
 
 ---
 
-## 📅 2026-11 当月灵感记录（共 28 天）
+## 📅 2026-11 当月灵感记录（共 29 天）
+
+### 🗓️ 2026-11-29 · 星期日 · 丙午马年 十月廿一
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg" alt="掠过海面 (2026-11-29)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 掠过海面**
+
+> 俯瞰挪威特罗姆瑟的索马若伊大桥
+
+📷 *© Roberto Moiola/Sysaworld/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **The quiet of late autumn heals loud days.**
+>
+> 深秋的安静，能治愈喧闹的日子。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/3ac5f134e8ca27ae895e29b815c2187e.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png" alt="每日一句 (2026-11-29)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `其他`
+
+> 「 为你深情点兵将，金戈铁马上战场。 」
+>
+> <p align="right">—— 郭高见 · 《回马枪》</p>
+
+#### 📜 每日诗词 &nbsp;`#秋`
+
+**《送毛伯温》** · 〔明代〕朱厚熜
+
+✨ **名句摘录**：「 *大将南征胆气豪，腰横秋水雁翎刀。* 」
+
+> 大将南征胆气豪，腰横秋水雁翎刀。  
+> 风吹鼍鼓山河动，电闪旌旗日月高。  
+> 天上麒麟原有种，穴中蝼蚁岂能逃。  
+> 太平待诏归来日，朕与先生解战袍。  
+
+---
 
 ### 🗓️ 2026-11-28 · 星期六 · 丙午马年 十月二十
 

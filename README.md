@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-370_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-368_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月二十-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--11--28-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-371_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-369_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿一-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--11--29-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-11-28 · 星期六 · 丙午马年 十月二十
+### 🗓️ 2026-11-29 · 星期日 · 丙午马年 十月廿一
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg" alt="跨越时光的桥梁 (2026-11-28)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg" alt="掠过海面 (2026-11-29)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 跨越时光的桥梁**
+**📍 掠过海面**
 
-> 捷克布拉格老城区与伏尔塔瓦河
+> 俯瞰挪威特罗姆瑟的索马若伊大桥
 
-📷 *© Lara_Uhryn/Getty Images*
+📷 *© Roberto Moiola/Sysaworld/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,35 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **There is beauty in letting go.**
+> **The quiet of late autumn heals loud days.**
 >
-> 在放下之中亦有美感。
+> 深秋的安静，能治愈喧闹的日子。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/301339290556a4d2082ce0a8c021f579.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/8f826fe4889239c224417136d408aecd.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/3ac5f134e8ca27ae895e29b815c2187e.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/8f826fe4889239c224417136d408aecd.png" alt="每日一句 (2026-11-28)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png" alt="每日一句 (2026-11-29)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `文学`
+#### 💬 每日一言 `其他`
 
-> 「 何以窥不破，何以辜负卿。 」
+> 「 为你深情点兵将，金戈铁马上战场。 」
 >
-> <p align="right">—— 肉包不吃肉 · 《二哈和他的白猫师尊》</p>
+> <p align="right">—— 郭高见 · 《回马枪》</p>
 
-#### 📜 每日诗词 &nbsp;`#白天`
+#### 📜 每日诗词 &nbsp;`#秋`
 
-**《水龙吟·甲辰岁寿韩南涧尚书》** · 〔宋代〕辛弃疾
+**《送毛伯温》** · 〔明代〕朱厚熜
 
-✨ **名句摘录**：「 *对桐阴、满庭清昼。* 」
+✨ **名句摘录**：「 *大将南征胆气豪，腰横秋水雁翎刀。* 」
 
-> 渡江天马南来，几人真是经纶手。长安父老，新亭风景，可怜依旧。夷甫诸人，神州沉陆，几曾回首。算平戎万里，功名本是，真儒事、君知否。  
-> 况有文章山斗。对桐阴、满庭清昼。当年堕地，而今试看，风云奔走。绿野风烟，平泉草木，东山歌酒。待他年，整顿乾坤事了，为先生寿。
+> 大将南征胆气豪，腰横秋水雁翎刀。  
+> 风吹鼍鼓山河动，电闪旌旗日月高。  
+> 天上麒麟原有种，穴中蝼蚁岂能逃。  
+> 太平待诏归来日，朕与先生解战袍。
 
 ---
 
@@ -85,7 +87,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-11** | 28 天 | 20 篇 | 28 条 | 28 首 | 28 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
+| **2026-11** | 29 天 | 21 篇 | 29 条 | 29 首 | 29 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
 | **2026-08** | 31 天 | 31 篇 | 31 条 | 31 首 | 0 张 | [📂 查看 2026-08 归档](archives/2026-08.md) |
