@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-371_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-369_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿一-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--11--29-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-372_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-370_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿二-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--11--30-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-11-29 · 星期日 · 丙午马年 十月廿一
+### 🗓️ 2026-11-30 · 星期一 · 丙午马年 十月廿二
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg" alt="掠过海面 (2026-11-29)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg" alt="滑移中的斯凯岛 (2026-11-30)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 掠过海面**
+**📍 滑移中的斯凯岛**
 
-> 俯瞰挪威特罗姆瑟的索马若伊大桥
+> 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰
 
-📷 *© Roberto Moiola/Sysaworld/Getty Images*
+📷 *© Matt Anderson Photography/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)
 
 </td>
 </tr>
@@ -49,35 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **The quiet of late autumn heals loud days.**
+> **The last leaves fall, making room for the coming snow.**
 >
-> 深秋的安静，能治愈喧闹的日子。
+> 最后的叶子落尽，为将至的雪腾出地方。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/3ac5f134e8ca27ae895e29b815c2187e.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/bc93d4f285ff5377b324d4f27d981f9c.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png" alt="每日一句 (2026-11-29)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png" alt="每日一句 (2026-11-30)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `其他`
+#### 💬 每日一言 `网络`
 
-> 「 为你深情点兵将，金戈铁马上战场。 」
+> 「 梦想还是要有的，万一见鬼了呢？ 」
 >
-> <p align="right">—— 郭高见 · 《回马枪》</p>
+> <p align="right">—— 《网络》</p>
 
 #### 📜 每日诗词 &nbsp;`#秋`
 
-**《送毛伯温》** · 〔明代〕朱厚熜
+**《水》** · 〔唐代〕张籍
 
-✨ **名句摘录**：「 *大将南征胆气豪，腰横秋水雁翎刀。* 」
+✨ **名句摘录**：「 *秋光照不极，鸟色去无边。* 」
 
-> 大将南征胆气豪，腰横秋水雁翎刀。  
-> 风吹鼍鼓山河动，电闪旌旗日月高。  
-> 天上麒麟原有种，穴中蝼蚁岂能逃。  
-> 太平待诏归来日，朕与先生解战袍。
+> 荡漾空沙际，虚明入远天。秋光照不极，鸟色去无边。  
+> 势引长云阔，波轻片雪连。汀洲杳难测，万古覆苍烟。
 
 ---
 
@@ -87,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-11** | 29 天 | 21 篇 | 29 条 | 29 首 | 29 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
+| **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
 | **2026-08** | 31 天 | 31 篇 | 31 条 | 31 首 | 0 张 | [📂 查看 2026-08 归档](archives/2026-08.md) |

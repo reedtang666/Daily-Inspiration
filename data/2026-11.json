@@ -913,5 +913,38 @@
         "秋"
       ]
     }
+  },
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "quote": {
+      "english": "The last leaves fall, making room for the coming snow.",
+      "chinese": "最后的叶子落尽，为将至的雪腾出地方。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/bc93d4f285ff5377b324d4f27d981f9c.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png"
+    },
+    "bing": {
+      "title": "滑移中的斯凯岛",
+      "story": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
+      "author": "© Matt Anderson Photography/Getty Images",
+      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "梦想还是要有的，万一见鬼了呢？",
+      "from": "网络",
+      "from_who": "",
+      "category": "网络"
+    },
+    "poem": {
+      "title": "水",
+      "dynasty": "唐代",
+      "author": "张籍",
+      "content": "荡漾空沙际，虚明入远天。秋光照不极，鸟色去无边。\n势引长云阔，波轻片雪连。汀洲杳难测，万古覆苍烟。",
+      "summary": "秋光照不极，鸟色去无边。",
+      "tags": [
+        "秋"
+      ]
+    }
   }
 }

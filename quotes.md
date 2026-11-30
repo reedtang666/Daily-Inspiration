@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **371** 天 · 每日一句 **359** 篇 · 每日一言 **371** 条 · 每日诗词 **369** 首 · 必应壁纸 **54** 张  
+> 📊 累计打卡 **372** 天 · 每日一句 **360** 篇 · 每日一言 **372** 条 · 每日诗词 **370** 首 · 必应壁纸 **55** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-11** | 29 天 | 21 篇 | 29 条 | 29 首 | 29 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
+| **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
 | **2026-08** | 31 天 | 31 篇 | 31 条 | 31 首 | 0 张 | [📂 查看 2026-08 归档](archives/2026-08.md) |
@@ -24,7 +24,66 @@
 
 ---
 
-## 📅 2026-11 当月灵感记录（共 29 天）
+## 📅 2026-11 当月灵感记录（共 30 天）
+
+### 🗓️ 2026-11-30 · 星期一 · 丙午马年 十月廿二
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg" alt="滑移中的斯凯岛 (2026-11-30)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 滑移中的斯凯岛**
+
+> 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰
+
+📷 *© Matt Anderson Photography/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **The last leaves fall, making room for the coming snow.**
+>
+> 最后的叶子落尽，为将至的雪腾出地方。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/bc93d4f285ff5377b324d4f27d981f9c.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png" alt="每日一句 (2026-11-30)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `网络`
+
+> 「 梦想还是要有的，万一见鬼了呢？ 」
+>
+> <p align="right">—— 《网络》</p>
+
+#### 📜 每日诗词 &nbsp;`#秋`
+
+**《水》** · 〔唐代〕张籍
+
+✨ **名句摘录**：「 *秋光照不极，鸟色去无边。* 」
+
+> 荡漾空沙际，虚明入远天。秋光照不极，鸟色去无边。  
+> 势引长云阔，波轻片雪连。汀洲杳难测，万古覆苍烟。  
+
+---
 
 ### 🗓️ 2026-11-29 · 星期日 · 丙午马年 十月廿一
 
