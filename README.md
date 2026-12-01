@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-372_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-370_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿二-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--11--30-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-373_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-371_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿四-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--02-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-11-30 · 星期一 · 丙午马年 十月廿二
+### 🗓️ 2026-12-02 · 星期三 · 丙午马年 十月廿四
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg" alt="滑移中的斯凯岛 (2026-11-30)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg" alt="瓦莱塔的黎明 (2026-12-02)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 滑移中的斯凯岛**
+**📍 瓦莱塔的黎明**
 
-> 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰
+> 瓦莱塔历史名城，马耳他
 
-📷 *© Matt Anderson Photography/Getty Images*
+📷 *© RudyBalasko/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **The last leaves fall, making room for the coming snow.**
+> **Cold mornings make warm hands a treasure.**
 >
-> 最后的叶子落尽，为将至的雪腾出地方。
+> 清晨越冷，暖手越是珍贵。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/bc93d4f285ff5377b324d4f27d981f9c.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/2e512b8c4f7698d9f250d8ef81a49ad4.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png" alt="每日一句 (2026-11-30)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png" alt="每日一句 (2026-12-02)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `网络`
+#### 💬 每日一言 `影视`
 
-> 「 梦想还是要有的，万一见鬼了呢？ 」
+> 「 总有一天你会笑着说出曾经令你痛苦的事情。 」
 >
-> <p align="right">—— 《网络》</p>
+> <p align="right">—— 《肖申克的救赎》</p>
 
-#### 📜 每日诗词 &nbsp;`#秋`
+#### 📜 每日诗词 &nbsp;`#凌晨` `#冬` `#晚上`
 
-**《水》** · 〔唐代〕张籍
+**《菩萨蛮·朔风吹散三更雪》** · 〔清代〕纳兰性德
 
-✨ **名句摘录**：「 *秋光照不极，鸟色去无边。* 」
+✨ **名句摘录**：「 *朔风吹散三更雪，倩魂犹恋桃花月。* 」
 
-> 荡漾空沙际，虚明入远天。秋光照不极，鸟色去无边。  
-> 势引长云阔，波轻片雪连。汀洲杳难测，万古覆苍烟。
+> 朔风吹散三更雪，倩魂犹恋桃花月。梦好莫催醒，由他好处行。  
+> 无端听画角，枕畔红冰薄。塞马一声嘶，残星拂大旗。
 
 ---
 
@@ -85,6 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **2026-12** | 1 天 | 1 篇 | 1 条 | 1 首 | 1 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |

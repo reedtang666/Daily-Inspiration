@@ -1,0 +1,37 @@
+{
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "quote": {
+      "english": "Cold mornings make warm hands a treasure.",
+      "chinese": "清晨越冷，暖手越是珍贵。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/2e512b8c4f7698d9f250d8ef81a49ad4.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png"
+    },
+    "bing": {
+      "title": "瓦莱塔的黎明",
+      "story": "瓦莱塔历史名城，马耳他",
+      "author": "© RudyBalasko/Getty Images",
+      "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "总有一天你会笑着说出曾经令你痛苦的事情。",
+      "from": "肖申克的救赎",
+      "from_who": "",
+      "category": "影视"
+    },
+    "poem": {
+      "title": "菩萨蛮·朔风吹散三更雪",
+      "dynasty": "清代",
+      "author": "纳兰性德",
+      "content": "朔风吹散三更雪，倩魂犹恋桃花月。梦好莫催醒，由他好处行。\n无端听画角，枕畔红冰薄。塞马一声嘶，残星拂大旗。",
+      "summary": "朔风吹散三更雪，倩魂犹恋桃花月。",
+      "tags": [
+        "凌晨",
+        "冬",
+        "晚上"
+      ]
+    }
+  }
+}
