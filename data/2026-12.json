@@ -33,5 +33,38 @@
         "晚上"
       ]
     }
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "quote": {
+      "english": "A long coat carries more courage than it looks.",
+      "chinese": "一件长大衣，藏着比看起来更多的勇气。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/bdbfac4c17b0764a4475e968d4d3697c.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/9f7013d8ca172e270598d7d082f0bdaf.png"
+    },
+    "bing": {
+      "title": "扎根历史",
+      "story": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度",
+      "author": "© Vincent Grafhorst/Minden Pictures",
+      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "没错，都被我，你们的希姆莱爷爷偷走啦！",
+      "from": "«宝库»，TNO启示录事件",
+      "from_who": "The New Order:Last Days of Europe",
+      "category": "游戏"
+    },
+    "poem": {
+      "title": "天道",
+      "dynasty": "唐代",
+      "author": "冯道",
+      "content": "穷达皆由命，何劳发叹声。\n但知行好事，莫要问前程。\n冬去冰须泮，春来草自生。\n请君观此理，天道甚分明。",
+      "summary": "冬去冰须泮，春来草自生。",
+      "tags": [
+        "冬"
+      ]
+    }
   }
 }
