@@ -97,5 +97,38 @@
       "summary": "空里流霜不觉飞，汀上白沙看不见。",
       "tags": []
     }
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "quote": {
+      "english": "I am not afraid of storms, for I am learning how to sail my ship.",
+      "chinese": "我不怕风暴，因为我正在学习驾驭我的船。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/e4cd631f703a0fdc677fa15ec7c1fa18.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png"
+    },
+    "bing": {
+      "title": "水岸边的生命",
+      "story": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国",
+      "author": "© Diana Robinson Photography/Getty Images",
+      "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "洞悉时空的流动，立于不败之地。",
+      "from": "和平精英",
+      "from_who": "时空魅影",
+      "category": "游戏"
+    },
+    "poem": {
+      "title": "咏华山",
+      "dynasty": "宋代",
+      "author": "寇准",
+      "content": "只有天在上，更无山与齐。\n举头红日近，回首白云低。",
+      "summary": "举头红日近，回首白云低。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }

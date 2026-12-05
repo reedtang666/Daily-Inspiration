@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **375** 天 · 每日一句 **363** 篇 · 每日一言 **375** 条 · 每日诗词 **373** 首 · 必应壁纸 **58** 张  
+> 📊 累计打卡 **376** 天 · 每日一句 **364** 篇 · 每日一言 **376** 条 · 每日诗词 **374** 首 · 必应壁纸 **59** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 3 天 | 3 篇 | 3 条 | 3 首 | 3 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 4 天 | 4 篇 | 4 条 | 4 首 | 4 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,66 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 3 天）
+## 📅 2026-12 当月灵感记录（共 4 天）
+
+### 🗓️ 2026-12-05 · 星期六 · 丙午马年 十月廿七
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg" alt="水岸边的生命 (2026-12-05)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 水岸边的生命**
+
+> 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国
+
+📷 *© Diana Robinson Photography/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **I am not afraid of storms, for I am learning how to sail my ship.**
+>
+> 我不怕风暴，因为我正在学习驾驭我的船。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/e4cd631f703a0fdc677fa15ec7c1fa18.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png" alt="每日一句 (2026-12-05)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `游戏`
+
+> 「 洞悉时空的流动，立于不败之地。 」
+>
+> <p align="right">—— 时空魅影 · 《和平精英》</p>
+
+#### 📜 每日诗词 &nbsp;`#白天`
+
+**《咏华山》** · 〔宋代〕寇准
+
+✨ **名句摘录**：「 *举头红日近，回首白云低。* 」
+
+> 只有天在上，更无山与齐。  
+> 举头红日近，回首白云低。  
+
+---
 
 ### 🗓️ 2026-12-04 · 星期五 · 丙午马年 十月廿六
 

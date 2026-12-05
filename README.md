@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-375_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-373_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿六-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--04-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-376_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-374_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿七-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--05-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-04 · 星期五 · 丙午马年 十月廿六
+### 🗓️ 2026-12-05 · 星期六 · 丙午马年 十月廿七
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg" alt="让野外的斑点身影长存 (2026-12-04)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg" alt="水岸边的生命 (2026-12-05)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 让野外的斑点身影长存**
+**📍 水岸边的生命**
 
-> 雌猎豹与幼崽，桑布鲁地区，肯尼亚
+> 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国
 
-📷 *© Andy Rouse/Nature Picture Library*
+📷 *© Diana Robinson Photography/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg)
 
 </td>
 </tr>
@@ -49,54 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **The shortest days still hold the longest stars.**
+> **I am not afraid of storms, for I am learning how to sail my ship.**
 >
-> 白昼最短的日子，星子却亮得最久。
+> 我不怕风暴，因为我正在学习驾驭我的船。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/733e4f09a5a7c4830956eb942b4a3e8e.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/1ca5d4dedb723618b2e53c5e322d1375.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/e4cd631f703a0fdc677fa15ec7c1fa18.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/1ca5d4dedb723618b2e53c5e322d1375.png" alt="每日一句 (2026-12-04)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png" alt="每日一句 (2026-12-05)" width="240" />
 </td>
 </tr>
 </table>
 
 #### 💬 每日一言 `游戏`
 
-> 「 大家都是凶器，同病相怜就好了。 」
+> 「 洞悉时空的流动，立于不败之地。 」
 >
-> <p align="right">—— 祖龙 · 《龙族幻想》</p>
+> <p align="right">—— 时空魅影 · 《和平精英》</p>
 
-#### 📜 每日诗词
+#### 📜 每日诗词 &nbsp;`#白天`
 
-**《春江花月夜》** · 〔唐代〕张若虚
+**《咏华山》** · 〔宋代〕寇准
 
-✨ **名句摘录**：「 *空里流霜不觉飞，汀上白沙看不见。* 」
+✨ **名句摘录**：「 *举头红日近，回首白云低。* 」
 
-> 春江潮水连海平，海上明月共潮生。  
-> 滟滟随波千万里，何处春江无月明！  
-> 江流宛转绕芳甸，月照花林皆似霰。  
-> 空里流霜不觉飞，汀上白沙看不见。  
-> 江天一色无纤尘，皎皎空中孤月轮。  
-> 江畔何人初见月，江月何年初照人？  
-
-<details><summary>📖 展开阅读余下 12 句（全诗共 18 句）</summary>
-
-> 人生代代无穷已，江月年年只相似。  
-> 不知江月待何人，但见长江送流水。  
-> 白云一片去悠悠，青枫浦上不胜愁。  
-> 谁家今夜扁舟子，何处相思明月楼？  
-> 可怜楼上月徘徊，应照离人妆镜台。  
-> 玉户帘中卷不去，捣衣砧上拂还来。  
-> 此时相望不相闻，愿逐月华流照君。  
-> 鸿雁长飞光不度，鱼龙潜跃水成文。  
-> 昨夜闲潭梦落花，可怜春半不还家。  
-> 江水流春去欲尽，江潭落月复西斜。  
-> 斜月沉沉藏海雾，碣石潇湘无限路。  
-> 不知乘月几人归，落月摇情满江树。  
-
-</details>
+> 只有天在上，更无山与齐。  
+> 举头红日近，回首白云低。
 
 ---
 
@@ -106,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 3 天 | 3 篇 | 3 条 | 3 首 | 3 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 4 天 | 4 篇 | 4 条 | 4 首 | 4 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
