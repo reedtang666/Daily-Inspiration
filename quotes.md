@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **376** 天 · 每日一句 **364** 篇 · 每日一言 **376** 条 · 每日诗词 **374** 首 · 必应壁纸 **59** 张  
+> 📊 累计打卡 **377** 天 · 每日一句 **365** 篇 · 每日一言 **377** 条 · 每日诗词 **375** 首 · 必应壁纸 **60** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 4 天 | 4 篇 | 4 条 | 4 首 | 4 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 5 天 | 5 篇 | 5 条 | 5 首 | 5 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,66 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 4 天）
+## 📅 2026-12 当月灵感记录（共 5 天）
+
+### 🗓️ 2026-12-06 · 星期日 · 丙午马年 十月廿八
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg" alt="童话般的全景 (2026-12-06)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 童话般的全景**
+
+> 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利
+
+📷 *© ZoltanGabor/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **Winter nights are just days wearing softer light.**
+>
+> 冬夜，不过是换上柔光的白天。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/107e6448c175f220b6fa2a2b59aceda3.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png" alt="每日一句 (2026-12-06)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `网易云`
+
+> 「 这个世界很大，告别的方式有多少种，人生的正确答案就有多少个。 」
+>
+> <p align="right">—— 《南唐闲人》</p>
+
+#### 📜 每日诗词 &nbsp;`#冬`
+
+**《早梅》** · 〔唐代〕张谓
+
+✨ **名句摘录**：「 *不知近水花先发，疑是经冬雪未销。* 」
+
+> 一树寒梅白玉条，迥临村路傍溪桥。  
+> 不知近水花先发，疑是经冬雪未销。  
+
+---
 
 ### 🗓️ 2026-12-05 · 星期六 · 丙午马年 十月廿七
 

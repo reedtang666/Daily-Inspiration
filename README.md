@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-376_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-374_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿七-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--05-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-377_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-375_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿八-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--06-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-05 · 星期六 · 丙午马年 十月廿七
+### 🗓️ 2026-12-06 · 星期日 · 丙午马年 十月廿八
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg" alt="水岸边的生命 (2026-12-05)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg" alt="童话般的全景 (2026-12-06)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 水岸边的生命**
+**📍 童话般的全景**
 
-> 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国
+> 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利
 
-📷 *© Diana Robinson Photography/Getty Images*
+📷 *© ZoltanGabor/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **I am not afraid of storms, for I am learning how to sail my ship.**
+> **Winter nights are just days wearing softer light.**
 >
-> 我不怕风暴，因为我正在学习驾驭我的船。
+> 冬夜，不过是换上柔光的白天。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/e4cd631f703a0fdc677fa15ec7c1fa18.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/107e6448c175f220b6fa2a2b59aceda3.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png" alt="每日一句 (2026-12-05)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png" alt="每日一句 (2026-12-06)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `游戏`
+#### 💬 每日一言 `网易云`
 
-> 「 洞悉时空的流动，立于不败之地。 」
+> 「 这个世界很大，告别的方式有多少种，人生的正确答案就有多少个。 」
 >
-> <p align="right">—— 时空魅影 · 《和平精英》</p>
+> <p align="right">—— 《南唐闲人》</p>
 
-#### 📜 每日诗词 &nbsp;`#白天`
+#### 📜 每日诗词 &nbsp;`#冬`
 
-**《咏华山》** · 〔宋代〕寇准
+**《早梅》** · 〔唐代〕张谓
 
-✨ **名句摘录**：「 *举头红日近，回首白云低。* 」
+✨ **名句摘录**：「 *不知近水花先发，疑是经冬雪未销。* 」
 
-> 只有天在上，更无山与齐。  
-> 举头红日近，回首白云低。
+> 一树寒梅白玉条，迥临村路傍溪桥。  
+> 不知近水花先发，疑是经冬雪未销。
 
 ---
 
@@ -85,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 4 天 | 4 篇 | 4 条 | 4 首 | 4 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 5 天 | 5 篇 | 5 条 | 5 首 | 5 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
