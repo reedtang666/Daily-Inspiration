@@ -196,5 +196,38 @@
         "冬"
       ]
     }
+  },
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "quote": {
+      "english": "Your breath in the cold proves you are trying.",
+      "chinese": "寒风里的白气，是你努力过的证明。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/a889cc187a30ed2b89a6b8555b18c599.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png"
+    },
+    "bing": {
+      "title": "北极光之舞",
+      "story": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
+      "author": "© Roberto Moiola/Getty Images",
+      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "没人喜欢血淋淋的现实，于是便给自己他人画了个大饼。",
+      "from": "一言官方Q群",
+      "from_who": "Why",
+      "category": "哲学"
+    },
+    "poem": {
+      "title": "木兰花慢·武林归舟中作",
+      "dynasty": "清代",
+      "author": "董士锡",
+      "content": "看斜阳一缕，刚送得，片帆归。正岸绕孤城，波回野渡，月暗闲堤。依稀是谁相忆，但轻魂如梦逐烟飞。赢得双双泪眼，从教涴尽罗衣。\n江南几日又天涯，谁与寄相思？怅夜夜霜花，空林开遍，也只侬知。安排十分秋色，便芳菲总是别离时。惟有醉将醽醁，任他柔橹轻移。",
+      "summary": "正岸绕孤城，波回野渡，月暗闲堤。",
+      "tags": [
+        "晚上"
+      ]
+    }
   }
 }

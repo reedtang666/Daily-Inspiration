@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-378_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-376_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月廿九-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--07-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-379_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-377_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月三十-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--08-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-07 · 星期一 · 丙午马年 十月廿九 &nbsp;`🌿 大雪`
+### 🗓️ 2026-12-08 · 星期二 · 丙午马年 十月三十
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg" alt="冬日的静谧雪境 (2026-12-07)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg" alt="北极光之舞 (2026-12-08)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 冬日的静谧雪境**
+**📍 北极光之舞**
 
-> 喀纳斯冬日雪景，新疆，中国
+> 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰
 
-📷 *© HuanPhoto/Shutterstock*
+📷 *© Roberto Moiola/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Heavy snow arrives, and the world turns one page whiter.**
+> **Your breath in the cold proves you are trying.**
 >
-> 大雪到来，世界翻过更白的一页。
+> 寒风里的白气，是你努力过的证明。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/dde12540b6f0242769db2366ce1a1894.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/61c86fa552c99a1a7e9c956a9de5d4bf.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/a889cc187a30ed2b89a6b8555b18c599.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/61c86fa552c99a1a7e9c956a9de5d4bf.png" alt="每日一句 (2026-12-07)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png" alt="每日一句 (2026-12-08)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `机灵`
+#### 💬 每日一言 `哲学`
 
-> 「 鱼和熊掌不可兼得，除非加钱。 」
+> 「 没人喜欢血淋淋的现实，于是便给自己他人画了个大饼。 」
 >
-> <p align="right">—— 中国的小赵 · 《网络》</p>
+> <p align="right">—— Why · 《一言官方Q群》</p>
 
-#### 📜 每日诗词 &nbsp;`#冬`
+#### 📜 每日诗词 &nbsp;`#晚上`
 
-**《鹧鸪天·元宵后独酌》** · 〔明代〕杨慎
+**《木兰花慢·武林归舟中作》** · 〔清代〕董士锡
 
-✨ **名句摘录**：「 *千点寒梅晓角中，一番春信画楼东。* 」
+✨ **名句摘录**：「 *正岸绕孤城，波回野渡，月暗闲堤。* 」
 
-> 千点寒梅晓角中，一番春信画楼东。收灯庭院迟迟月，落索秋千翦翦风。  
-> 鱼雁杳，水云重，异乡节序恨匆匆。当歌幸有金陵子，翠斝清尊莫放空。
+> 看斜阳一缕，刚送得，片帆归。正岸绕孤城，波回野渡，月暗闲堤。依稀是谁相忆，但轻魂如梦逐烟飞。赢得双双泪眼，从教涴尽罗衣。  
+> 江南几日又天涯，谁与寄相思？怅夜夜霜花，空林开遍，也只侬知。安排十分秋色，便芳菲总是别离时。惟有醉将醽醁，任他柔橹轻移。
 
 ---
 
@@ -85,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 6 天 | 6 篇 | 6 条 | 6 首 | 6 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 7 天 | 7 篇 | 7 条 | 7 首 | 7 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
