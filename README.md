@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-379_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-377_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_十月三十-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--08-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-380_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-378_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初一-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--09-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-08 · 星期二 · 丙午马年 十月三十
+### 🗓️ 2026-12-09 · 星期三 · 丙午马年 冬月初一
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg" alt="北极光之舞 (2026-12-08)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg" alt="历史的金色光芒 (2026-12-09)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 北极光之舞**
+**📍 历史的金色光芒**
 
-> 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰
+> 阿波罗神庙，锡德古城，安塔利亚，土耳其
 
-📷 *© Roberto Moiola/Getty Images*
+📷 *© ozgurdonmaz/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,34 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Your breath in the cold proves you are trying.**
+> **A simple bowl of dumplings can beat any feast.**
 >
-> 寒风里的白气，是你努力过的证明。
+> 一碗简单的饺子，胜过任何盛宴。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/a889cc187a30ed2b89a6b8555b18c599.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/dfd7ed304c307ec1e30b35bfd2790e19.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/1bd9fd6fd69be24278d4d570ae3e7922.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png" alt="每日一句 (2026-12-08)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/1bd9fd6fd69be24278d4d570ae3e7922.png" alt="每日一句 (2026-12-09)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `哲学`
+#### 💬 每日一言 `诗词`
 
-> 「 没人喜欢血淋淋的现实，于是便给自己他人画了个大饼。 」
+> 「 美人自古如名将，不许人间见白头。 」
 >
-> <p align="right">—— Why · 《一言官方Q群》</p>
+> <p align="right">—— 《随园诗话·卷四》</p>
 
-#### 📜 每日诗词 &nbsp;`#晚上`
+#### 📜 每日诗词 &nbsp;`#冬`
 
-**《木兰花慢·武林归舟中作》** · 〔清代〕董士锡
+**《暗香·旧时月色》** · 〔宋代〕姜夔
 
-✨ **名句摘录**：「 *正岸绕孤城，波回野渡，月暗闲堤。* 」
+✨ **名句摘录**：「 *辛亥之冬，余载雪诣石湖。* 」
 
-> 看斜阳一缕，刚送得，片帆归。正岸绕孤城，波回野渡，月暗闲堤。依稀是谁相忆，但轻魂如梦逐烟飞。赢得双双泪眼，从教涴尽罗衣。  
-> 江南几日又天涯，谁与寄相思？怅夜夜霜花，空林开遍，也只侬知。安排十分秋色，便芳菲总是别离时。惟有醉将醽醁，任他柔橹轻移。
+> 辛亥之冬，余载雪诣石湖。止既月，授简索句，且征新声，作此两曲，石湖把玩不已，使二妓肆习之，音节谐婉，乃名之曰《暗香》、《疏影》。  
+> 旧时月色，算几番照我，梅边吹笛？唤起玉人，不管清寒与攀摘。何逊而今渐老，都忘却春风词笔。但怪得竹外疏花，香冷入瑶席。  
+> 江国，正寂寂，叹寄与路遥，夜雪初积。翠尊易泣，红萼无言耿相忆。长记曾携手处，千树压、西湖寒碧。又片片、吹尽也，几时见得？
 
 ---
 
@@ -85,7 +86,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 7 天 | 7 篇 | 7 条 | 7 首 | 7 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 8 天 | 8 篇 | 8 条 | 8 首 | 8 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |

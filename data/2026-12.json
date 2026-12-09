@@ -229,5 +229,38 @@
         "晚上"
       ]
     }
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "quote": {
+      "english": "A simple bowl of dumplings can beat any feast.",
+      "chinese": "一碗简单的饺子，胜过任何盛宴。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/dfd7ed304c307ec1e30b35bfd2790e19.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/1bd9fd6fd69be24278d4d570ae3e7922.png"
+    },
+    "bing": {
+      "title": "历史的金色光芒",
+      "story": "阿波罗神庙，锡德古城，安塔利亚，土耳其",
+      "author": "© ozgurdonmaz/Getty Images",
+      "copyright": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "美人自古如名将，不许人间见白头。",
+      "from": "随园诗话·卷四",
+      "from_who": "",
+      "category": "诗词"
+    },
+    "poem": {
+      "title": "暗香·旧时月色",
+      "dynasty": "宋代",
+      "author": "姜夔",
+      "content": "辛亥之冬，余载雪诣石湖。止既月，授简索句，且征新声，作此两曲，石湖把玩不已，使二妓肆习之，音节谐婉，乃名之曰《暗香》、《疏影》。\n旧时月色，算几番照我，梅边吹笛？唤起玉人，不管清寒与攀摘。何逊而今渐老，都忘却春风词笔。但怪得竹外疏花，香冷入瑶席。\n江国，正寂寂，叹寄与路遥，夜雪初积。翠尊易泣，红萼无言耿相忆。长记曾携手处，千树压、西湖寒碧。又片片、吹尽也，几时见得？",
+      "summary": "辛亥之冬，余载雪诣石湖。",
+      "tags": [
+        "冬"
+      ]
+    }
   }
 }
