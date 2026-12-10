@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-380_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-378_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初一-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--09-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-381_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-379_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初二-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--10-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-09 · 星期三 · 丙午马年 冬月初一
+### 🗓️ 2026-12-10 · 星期四 · 丙午马年 冬月初二
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg" alt="历史的金色光芒 (2026-12-09)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg" alt="荒野的呼吸 (2026-12-10)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 历史的金色光芒**
+**📍 荒野的呼吸**
 
-> 阿波罗神庙，锡德古城，安塔利亚，土耳其
+> 黎明时分的黇鹿，柴郡，英格兰
 
-📷 *© ozgurdonmaz/Getty Images*
+📷 *© Ben Hall/Nature Picture Library*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg)
 
 </td>
 </tr>
@@ -49,34 +49,80 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **A simple bowl of dumplings can beat any feast.**
+> **It is only with the heart that one can see rightly.**
 >
-> 一碗简单的饺子，胜过任何盛宴。
+> 只有用心，才能看得清楚。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/dfd7ed304c307ec1e30b35bfd2790e19.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/1bd9fd6fd69be24278d4d570ae3e7922.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/891c6b788ae6ba3adb696eededc39664.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/faf1e35b54a16352da220b719967ab1c.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/1bd9fd6fd69be24278d4d570ae3e7922.png" alt="每日一句 (2026-12-09)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/faf1e35b54a16352da220b719967ab1c.png" alt="每日一句 (2026-12-10)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `诗词`
+#### 💬 每日一言 `游戏`
 
-> 「 美人自古如名将，不许人间见白头。 」
+> 「 我会尽力照看我能照顾的事物，直到我到达生命的尽头。 」
 >
-> <p align="right">—— 《随园诗话·卷四》</p>
+> <p align="right">—— Minecraft · 《终末之诗》</p>
 
-#### 📜 每日诗词 &nbsp;`#冬`
+#### 📜 每日诗词 &nbsp;`#晚上`
 
-**《暗香·旧时月色》** · 〔宋代〕姜夔
+**《悼亡诗三首》** · 〔魏晋〕潘安
 
-✨ **名句摘录**：「 *辛亥之冬，余载雪诣石湖。* 」
+✨ **名句摘录**：「 *岁寒无与同，朗月何胧胧。* 」
 
-> 辛亥之冬，余载雪诣石湖。止既月，授简索句，且征新声，作此两曲，石湖把玩不已，使二妓肆习之，音节谐婉，乃名之曰《暗香》、《疏影》。  
-> 旧时月色，算几番照我，梅边吹笛？唤起玉人，不管清寒与攀摘。何逊而今渐老，都忘却春风词笔。但怪得竹外疏花，香冷入瑶席。  
-> 江国，正寂寂，叹寄与路遥，夜雪初积。翠尊易泣，红萼无言耿相忆。长记曾携手处，千树压、西湖寒碧。又片片、吹尽也，几时见得？
+> 荏苒冬春谢，寒暑忽流易。  
+> 之子归穷泉，重壤永幽隔。  
+> 私怀谁克从，淹留亦何益。  
+> 僶俛恭朝命，回心反初役。  
+> 望庐思其人，入室想所历。  
+> 帏屏无髣髴，翰墨有馀迹。  
+
+<details><summary>📖 展开阅读余下 38 句（全诗共 44 句）</summary>
+
+> 流芳未及歇，遗挂犹在壁。  
+> 怅恍如或存，回惶忡惊惕。  
+> 如彼翰林鸟，双栖一朝只。  
+> 如彼游川鱼，比目中路析。  
+> 春风缘隙来，晨霤承檐滴。  
+> 寝息何时忘，沉忧日盈积。  
+> 庶几有时衰，庄缶犹可击。  
+> 皎皎窗中月，照我室南端。  
+> 清商应秋至，溽暑随节阑。  
+> 凛凛凉风升，始觉夏衾单。  
+> 岂曰无重纩，谁与同岁寒。  
+> 岁寒无与同，朗月何胧胧。  
+> 展转盻枕席，长簟竟床空。  
+> 床空委清尘，室虚来悲风。  
+> 独无李氏灵，髣髴覩尔容。  
+> 抚衿长叹息，不觉涕沾胸。  
+> 沾胸安能已，悲怀从中起。  
+> 寝兴目存形，遗音犹在耳。  
+> 上惭东门吴，下愧蒙庄子。  
+> 赋诗欲言志，此志难具纪。  
+> 命也可奈何，长戚自令鄙。  
+> 曜灵运天机，四节代迁逝。  
+> 凄凄朝露凝，烈烈夕风厉。  
+> 奈何悼淑俪，仪容永潜翳。  
+> 念此如昨日，谁知已卒岁。  
+> 改服从朝政，哀心寄私制。  
+> 茵帱张故房，朔望临尔祭。  
+> 尔祭讵几时，朔望忽复尽。  
+> 衾裳一毁撤，千载不复引。  
+> 亹亹朞月周，戚戚弥相愍。  
+> 悲怀感物来，泣涕应情陨。  
+> 驾言陟东阜，望坟思纡轸。  
+> 徘徊墟墓间，欲去复不忍。  
+> 徘徊不忍去，徙倚步踟蹰。  
+> 落叶委埏侧，枯荄带坟隅。  
+> 孤魂独茕茕，安知灵与无。  
+> 投心遵朝命，挥涕强就车。  
+> 谁谓帝宫远，路极悲有余。  
+
+</details>
 
 ---
 
@@ -86,7 +132,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 8 天 | 8 篇 | 8 条 | 8 首 | 8 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 9 天 | 9 篇 | 9 条 | 9 首 | 9 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
