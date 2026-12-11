@@ -295,5 +295,38 @@
         "晚上"
       ]
     }
+  },
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "quote": {
+      "english": "Even if ordinary and clumsy, not giving up is itself a shining point.",
+      "chinese": "即使平凡笨拙，不放弃本身就是闪光点。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/9bc792695508ac8470eb2870c94af707.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/4915e8234d55437b1e13e92e647354f0.png"
+    },
+    "bing": {
+      "title": "礼赞大自然的巨人",
+      "story": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度",
+      "author": "© anand purohit/Getty Images",
+      "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "别磨蹭，只有现在自己才能改变自己的未来！",
+      "from": "灵感",
+      "from_who": "无名者",
+      "category": "原创"
+    },
+    "poem": {
+      "title": "声声慢",
+      "dynasty": "宋代",
+      "author": "张炎",
+      "content": "秋高，光景奇绝，与姜白石垂虹夜游，同一清致也。\n晴光转树，晓气分岚，何人野渡横舟。断柳枯蝉，凉意正满西州。匆匆载花载酒，便无情、也自风流。芳昼短，奈不堪深夜，秉烛来游。\n谁识山中朝暮，向白云一笑，今古无愁。散发吟商，此兴万里悠悠。清狂未应似我，倚高寒、隔水呼鸥。须待月，许多清、都付与秋。",
+      "summary": "须待月，许多清、都付与秋。",
+      "tags": [
+        "晚上"
+      ]
+    }
   }
 }
