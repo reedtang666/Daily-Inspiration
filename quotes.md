@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **382** 天 · 每日一句 **370** 篇 · 每日一言 **382** 条 · 每日诗词 **380** 首 · 必应壁纸 **65** 张  
+> 📊 累计打卡 **383** 天 · 每日一句 **371** 篇 · 每日一言 **383** 条 · 每日诗词 **381** 首 · 必应壁纸 **66** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 10 天 | 10 篇 | 10 条 | 10 首 | 10 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 11 天 | 11 篇 | 11 条 | 11 首 | 11 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,66 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 10 天）
+## 📅 2026-12 当月灵感记录（共 11 天）
+
+### 🗓️ 2026-12-12 · 星期六 · 丙午马年 冬月初四
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg" alt="礼赞节日宠儿 (2026-12-12)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 礼赞节日宠儿**
+
+> 一品红植株
+
+📷 *© egiadone/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **Every road offers its own unique scenery, and every person is a singular existence.**
+>
+> 每一条路都是独特的风景，每一个人都是唯一的存在。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/e8d679024b83eda80113c0aaf788faef.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png" alt="每日一句 (2026-12-12)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `诗词`
+
+> 「 合抱之木，生于毫末；九层之台，起于累土；千里之行，始于足下。 」
+>
+> <p align="right">—— 《老子·德经·第六十四章》</p>
+
+#### 📜 每日诗词 &nbsp;`#晚上`
+
+**《鹊桥仙·夜闻杜鹃》** · 〔宋代〕陆游
+
+✨ **名句摘录**：「 *林莺巢燕总无声，但月夜、常啼杜宇。* 」
+
+> 茅檐人静，蓬窗灯暗，春晚连江风雨。林莺巢燕总无声，但月夜、常啼杜宇。  
+> 催成清泪，惊残孤梦，又拣深枝飞去。故山犹自不堪听，况半世、飘然羁旅！  
+
+---
 
 ### 🗓️ 2026-12-11 · 星期五 · 丙午马年 冬月初三
 
