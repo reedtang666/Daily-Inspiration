@@ -361,5 +361,38 @@
         "晚上"
       ]
     }
+  },
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "quote": {
+      "english": "Streetlights come on early, like patient friends.",
+      "chinese": "路灯亮得早了，像耐心的朋友。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/481cf0b9beac8b6940225008b6914134.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png"
+    },
+    "bing": {
+      "title": "身形虽小，强健坚韧",
+      "story": "夕阳下的冰岛马",
+      "author": "© Jude Limage/Getty Images",
+      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "僕の正しさはここにある。",
+      "from": "Brand New",
+      "from_who": "大森元貴",
+      "category": "其他"
+    },
+    "poem": {
+      "title": "兰陵王",
+      "dynasty": "宋代",
+      "author": "秦观",
+      "content": "雨初歇。帘卷一钩淡月。望河汉、几点疏星，冉冉纤云度林樾。此景清更绝。谁念温柔蕴结。孤灯暗，独步华堂，蟋蟀莎阶弄时节。\n沈思恨难说。忆花底相逢，亲赠罗缬。春鸿秋雁轻离别。拟寻个锦鳞，寄将尺素，又恐烟波路隔越。歌残唾壶缺。\n凄咽。意空切。但醉损琼卮，望断蔗瑶阙。御沟曾解流红叶。待何日重见，霓裳听彻。彩楼天远，夜夜襟袖染啼血。",
+      "summary": "彩楼天远，夜夜襟袖染啼血。",
+      "tags": [
+        "晚上"
+      ]
+    }
   }
 }

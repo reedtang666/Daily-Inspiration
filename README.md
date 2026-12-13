@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-383_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-381_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初四-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--12-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-384_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-382_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初五-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--13-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-12 · 星期六 · 丙午马年 冬月初四
+### 🗓️ 2026-12-13 · 星期日 · 丙午马年 冬月初五
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg" alt="礼赞节日宠儿 (2026-12-12)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg" alt="身形虽小，强健坚韧 (2026-12-13)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 礼赞节日宠儿**
+**📍 身形虽小，强健坚韧**
 
-> 一品红植株
+> 夕阳下的冰岛马
 
-📷 *© egiadone/Getty Images*
+📷 *© Jude Limage/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,34 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Every road offers its own unique scenery, and every person is a singular existence.**
+> **Streetlights come on early, like patient friends.**
 >
-> 每一条路都是独特的风景，每一个人都是唯一的存在。
+> 路灯亮得早了，像耐心的朋友。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/e8d679024b83eda80113c0aaf788faef.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/481cf0b9beac8b6940225008b6914134.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png" alt="每日一句 (2026-12-12)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png" alt="每日一句 (2026-12-13)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `诗词`
+#### 💬 每日一言 `其他`
 
-> 「 合抱之木，生于毫末；九层之台，起于累土；千里之行，始于足下。 」
+> 「 僕の正しさはここにある。 」
 >
-> <p align="right">—— 《老子·德经·第六十四章》</p>
+> <p align="right">—— 大森元貴 · 《Brand New》</p>
 
 #### 📜 每日诗词 &nbsp;`#晚上`
 
-**《鹊桥仙·夜闻杜鹃》** · 〔宋代〕陆游
+**《兰陵王》** · 〔宋代〕秦观
 
-✨ **名句摘录**：「 *林莺巢燕总无声，但月夜、常啼杜宇。* 」
+✨ **名句摘录**：「 *彩楼天远，夜夜襟袖染啼血。* 」
 
-> 茅檐人静，蓬窗灯暗，春晚连江风雨。林莺巢燕总无声，但月夜、常啼杜宇。  
-> 催成清泪，惊残孤梦，又拣深枝飞去。故山犹自不堪听，况半世、飘然羁旅！
+> 雨初歇。帘卷一钩淡月。望河汉、几点疏星，冉冉纤云度林樾。此景清更绝。谁念温柔蕴结。孤灯暗，独步华堂，蟋蟀莎阶弄时节。  
+> 沈思恨难说。忆花底相逢，亲赠罗缬。春鸿秋雁轻离别。拟寻个锦鳞，寄将尺素，又恐烟波路隔越。歌残唾壶缺。  
+> 凄咽。意空切。但醉损琼卮，望断蔗瑶阙。御沟曾解流红叶。待何日重见，霓裳听彻。彩楼天远，夜夜襟袖染啼血。
 
 ---
 
@@ -85,7 +86,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 11 天 | 11 篇 | 11 条 | 11 首 | 11 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 12 天 | 12 篇 | 12 条 | 12 首 | 12 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
