@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-385_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-383_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初六-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--14-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-386_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-384_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初八-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--16-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-14 · 星期一 · 丙午马年 冬月初六
+### 🗓️ 2026-12-16 · 星期三 · 丙午马年 冬月初八
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg" alt="观鸟爱好者，集合！ (2026-12-14)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg" alt="白雪与山辉 (2026-12-16)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 观鸟爱好者，集合！**
+**📍 白雪与山辉**
 
-> 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国
+> 日出时的云杉林与群山，波克卢卡，斯洛文尼亚
 
-📷 *© Marie Read/Minden Pictures*
+📷 *© 24K-Production/Alamy*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg)
 
 </td>
 </tr>
@@ -49,37 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Ice on the river is just water practicing patience.**
+> **Winter light turns an ordinary walk into gold.**
 >
-> 河面的冰，是水在练习耐心。
+> 冬日的光，把平常的散步镀成金色。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/19f6ac2fb616287bd70c4fc987c6110f.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/fafd9c540dfe5472e1b00ab30cab49ee.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png" alt="每日一句 (2026-12-14)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png" alt="每日一句 (2026-12-16)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `诗词`
+#### 💬 每日一言 `哲学`
 
-> 「 念桥边、红药年年，知为谁生？ 」
+> 「 巧合是上帝默默操控世界的方式。 」
 >
-> <p align="right">—— 姜夔 · 《扬州慢》</p>
+> <p align="right">—— 爱因斯坦 · 《佚名》</p>
 
-#### 📜 每日诗词 &nbsp;`#晚上`
+#### 📜 每日诗词 &nbsp;`#凌晨` `#晚上`
 
-**《秋夜长》** · 〔唐代〕王勃
+**《劝学》** · 〔唐代〕颜真卿
 
-✨ **名句摘录**：「 *鸣环曳履出长廊，为君秋夜捣衣裳。* 」
+✨ **名句摘录**：「 *三更灯火五更鸡，正是男儿读书时。* 」
 
-> 秋夜长，殊未央，月明白露澄清光，层城绮阁遥相望。  
-> 遥相望，川无梁，北风受节南雁翔，崇兰委质时菊芳。  
-> 鸣环曳履出长廊，为君秋夜捣衣裳。  
-> 纤罗对凤凰，丹绮双鸳鸯，调砧乱杵思自伤。  
-> 思自伤，征夫万里戍他乡。鹤关音信断，龙门道路长。  
-> 君在天一方，寒衣徒自香。
+> 三更灯火五更鸡，正是男儿读书时。  
+> 黑发不知勤学早，白首方悔读书迟。
 
 ---
 
@@ -89,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 13 天 | 13 篇 | 13 条 | 13 首 | 13 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 14 天 | 14 篇 | 14 条 | 14 首 | 14 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |

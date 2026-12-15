@@ -427,5 +427,39 @@
         "晚上"
       ]
     }
+  },
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "quote": {
+      "english": "Winter light turns an ordinary walk into gold.",
+      "chinese": "冬日的光，把平常的散步镀成金色。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/fafd9c540dfe5472e1b00ab30cab49ee.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png"
+    },
+    "bing": {
+      "title": "白雪与山辉",
+      "story": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
+      "author": "© 24K-Production/Alamy",
+      "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "巧合是上帝默默操控世界的方式。",
+      "from": "佚名",
+      "from_who": "爱因斯坦",
+      "category": "哲学"
+    },
+    "poem": {
+      "title": "劝学",
+      "dynasty": "唐代",
+      "author": "颜真卿",
+      "content": "三更灯火五更鸡，正是男儿读书时。\n黑发不知勤学早，白首方悔读书迟。",
+      "summary": "三更灯火五更鸡，正是男儿读书时。",
+      "tags": [
+        "凌晨",
+        "晚上"
+      ]
+    }
   }
 }
