@@ -445,19 +445,18 @@
       "url_4k": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg"
     },
     "hitokoto": {
-      "content": "巧合是上帝默默操控世界的方式。",
-      "from": "佚名",
-      "from_who": "爱因斯坦",
-      "category": "哲学"
+      "content": "舟中暗坐附耳滔滔放歌声。",
+      "from": "宿草经年",
+      "from_who": "楼玉明只是路过",
+      "category": "网络"
     },
     "poem": {
-      "title": "劝学",
-      "dynasty": "唐代",
-      "author": "颜真卿",
-      "content": "三更灯火五更鸡，正是男儿读书时。\n黑发不知勤学早，白首方悔读书迟。",
-      "summary": "三更灯火五更鸡，正是男儿读书时。",
+      "title": "诉衷情·花前月下暂相逢",
+      "dynasty": "宋代",
+      "author": "张先",
+      "content": "花前月下暂相逢。苦恨阻从容。何况酒醒梦断，花谢月朦胧。\n花不尽，月无穷。两心同。此时愿作，杨柳千丝，绊惹春风。",
+      "summary": "何况酒醒梦断，花谢月朦胧。",
       "tags": [
-        "凌晨",
         "晚上"
       ]
     }
