@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-386_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-384_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初八-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--16-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-387_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-385_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月初九-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--17-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-16 · 星期三 · 丙午马年 冬月初八
+### 🗓️ 2026-12-17 · 星期四 · 丙午马年 冬月初九
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg" alt="白雪与山辉 (2026-12-16)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg" alt="沿途皆是风景 (2026-12-17)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 白雪与山辉**
+**📍 沿途皆是风景**
 
-> 日出时的云杉林与群山，波克卢卡，斯洛文尼亚
+> 第一只见川桥梁，福岛县，日本
 
-📷 *© 24K-Production/Alamy*
+📷 *© iStock/Getty Images Plus*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Winter light turns an ordinary walk into gold.**
+> **The warmest hats are the ones knitted by hand.**
 >
-> 冬日的光，把平常的散步镀成金色。
+> 最暖的帽子，是亲手织的那顶。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/fafd9c540dfe5472e1b00ab30cab49ee.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/507f7305100bd340c307529fed654493.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/91143d8d2d20bae253c6179a425215ef.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png" alt="每日一句 (2026-12-16)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/91143d8d2d20bae253c6179a425215ef.png" alt="每日一句 (2026-12-17)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `网络`
+#### 💬 每日一言 `其他`
 
-> 「 舟中暗坐附耳滔滔放歌声。 」
+> 「 日月何寿，江海滴更漏。 」
 >
-> <p align="right">—— 楼玉明只是路过 · 《宿草经年》</p>
+> <p align="right">—— 颀鞍 · 《吹梦到西洲》</p>
 
-#### 📜 每日诗词 &nbsp;`#晚上`
+#### 📜 每日诗词 &nbsp;`#白天`
 
-**《诉衷情·花前月下暂相逢》** · 〔宋代〕张先
+**《水调歌头·赋三门津》** · 〔金朝〕元好问
 
-✨ **名句摘录**：「 *何况酒醒梦断，花谢月朦胧。* 」
+✨ **名句摘录**：「 *长风怒卷高浪，飞洒日光寒。* 」
 
-> 花前月下暂相逢。苦恨阻从容。何况酒醒梦断，花谢月朦胧。  
-> 花不尽，月无穷。两心同。此时愿作，杨柳千丝，绊惹春风。
+> 黄河九天上，人鬼瞰重关。长风怒卷高浪，飞洒日光寒。峻似吕梁千仞，壮似钱塘八月，直下洗尘寰。万象入横溃，依旧一峰闲。  
+> 仰危巢，双鹄过，杳难攀。人间此险何用，万古袐神奸。不用燃犀下照，未必佽飞强射，有力障狂澜。唤取骑鲸客，挝鼓过银山。
 
 ---
 
@@ -85,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 14 天 | 14 篇 | 14 条 | 14 首 | 14 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 15 天 | 15 篇 | 15 条 | 15 首 | 15 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |

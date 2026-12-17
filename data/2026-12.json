@@ -460,5 +460,38 @@
         "晚上"
       ]
     }
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "quote": {
+      "english": "The warmest hats are the ones knitted by hand.",
+      "chinese": "最暖的帽子，是亲手织的那顶。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/507f7305100bd340c307529fed654493.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/91143d8d2d20bae253c6179a425215ef.png"
+    },
+    "bing": {
+      "title": "沿途皆是风景",
+      "story": "第一只见川桥梁，福岛县，日本",
+      "author": "© iStock/Getty Images Plus",
+      "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "日月何寿，江海滴更漏。",
+      "from": "吹梦到西洲",
+      "from_who": "颀鞍",
+      "category": "其他"
+    },
+    "poem": {
+      "title": "水调歌头·赋三门津",
+      "dynasty": "金朝",
+      "author": "元好问",
+      "content": "黄河九天上，人鬼瞰重关。长风怒卷高浪，飞洒日光寒。峻似吕梁千仞，壮似钱塘八月，直下洗尘寰。万象入横溃，依旧一峰闲。\n仰危巢，双鹄过，杳难攀。人间此险何用，万古袐神奸。不用燃犀下照，未必佽飞强射，有力障狂澜。唤取骑鲸客，挝鼓过银山。",
+      "summary": "长风怒卷高浪，飞洒日光寒。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }
