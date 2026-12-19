@@ -524,5 +524,38 @@
       "summary": "滟滟随波千万里，何处春江无月明！",
       "tags": []
     }
+  },
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "quote": {
+      "english": "Even frozen rivers remember which way to run.",
+      "chinese": "封冻的河，也记得自己奔流的方向。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/2f32cc1c517f14356e0233037d2b8f69.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/c31f8ad139c9c2fa15726e0c3c8a939c.png"
+    },
+    "bing": {
+      "title": "黑白相映的冬天",
+      "story": "两只正在爬树的大熊猫，四川省，中国",
+      "author": "© Juan Carlos Munoz/Minden",
+      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "医院的墙听到了比教堂更多的祈祷。",
+      "from": "网易云音乐",
+      "from_who": "网络",
+      "category": "网易云"
+    },
+    "poem": {
+      "title": "菩萨蛮·白日惊飚冬已半",
+      "dynasty": "清代",
+      "author": "纳兰性德",
+      "content": "惊飙掠地冬将半，解鞍正值昏鸦乱。冰合大河流，茫茫一片愁。\n烧痕空极望，鼓角高城上。明日近长安，客心愁未阑。",
+      "summary": "惊飙掠地冬将半，解鞍正值昏鸦乱。",
+      "tags": [
+        "冬"
+      ]
+    }
   }
 }
