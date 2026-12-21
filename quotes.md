@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **390** 天 · 每日一句 **378** 篇 · 每日一言 **390** 条 · 每日诗词 **388** 首 · 必应壁纸 **73** 张  
+> 📊 累计打卡 **391** 天 · 每日一句 **379** 篇 · 每日一言 **391** 条 · 每日诗词 **389** 首 · 必应壁纸 **74** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 18 天 | 18 篇 | 18 条 | 18 首 | 18 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 19 天 | 19 篇 | 19 条 | 19 首 | 19 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,66 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 18 天）
+## 📅 2026-12 当月灵感记录（共 19 天）
+
+### 🗓️ 2026-12-21 · 星期一 · 丙午马年 冬月十三
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg" alt="班夫的美景 (2026-12-21)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 班夫的美景**
+
+> 梦莲湖，班夫国家公园，加拿大
+
+📷 *© sara_winter/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **The longest night of the year is already turning.**
+>
+> 一年中最长的夜，已经开始转向白天。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png" alt="每日一句 (2026-12-21)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `动画`
+
+> 「 我除了投三分，就什么都没有了…… 」
+>
+> <p align="right">—— 《灌篮高手》</p>
+
+#### 📜 每日诗词 &nbsp;`#白天`
+
+**《望江南·江南柳》** · 〔宋代〕欧阳修
+
+✨ **名句摘录**：「 *江南柳，叶小未成阴。* 」
+
+> 江南柳，叶小未成阴。人为丝轻那忍折，莺嫌枝嫩不胜吟。留著待春深。  
+> 十四五，闲抱琵琶寻。阶上簸钱阶下走，恁时相见早留心。何况到如今。  
+
+---
 
 ### 🗓️ 2026-12-20 · 星期日 · 丙午马年 冬月十二
 

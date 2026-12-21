@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-390_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-388_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十二-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--20-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-391_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-389_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十三-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--21-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-20 · 星期日 · 丙午马年 冬月十二
+### 🗓️ 2026-12-21 · 星期一 · 丙午马年 冬月十三
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg" alt="温暖极夜 (2026-12-20)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg" alt="班夫的美景 (2026-12-21)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 温暖极夜**
+**📍 班夫的美景**
 
-> 哈姆诺伊上空的北极光，挪威
+> 梦莲湖，班夫国家公园，加拿大
 
-📷 *© Piotr Krzeslak/Shutterstock*
+📷 *© sara_winter/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg)
 
 </td>
 </tr>
@@ -49,54 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Count the streetlights, and feel less alone.**
+> **The longest night of the year is already turning.**
 >
-> 数一数路灯，就没那么孤单。
+> 一年中最长的夜，已经开始转向白天。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/6a77626c8eaf596bca96637ad2506f5d.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png" alt="每日一句 (2026-12-20)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png" alt="每日一句 (2026-12-21)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `漫画`
+#### 💬 每日一言 `动画`
 
-> 「 不主动行动的话，什么都得不到。恋爱，本就是全力进攻。 」
+> 「 我除了投三分，就什么都没有了…… 」
 >
-> <p align="right">—— 古味直志 · 《伪恋》</p>
+> <p align="right">—— 《灌篮高手》</p>
 
-#### 📜 每日诗词
+#### 📜 每日诗词 &nbsp;`#白天`
 
-**《春江花月夜》** · 〔唐代〕张若虚
+**《望江南·江南柳》** · 〔宋代〕欧阳修
 
-✨ **名句摘录**：「 *江流宛转绕芳甸，月照花林皆似霰。* 」
+✨ **名句摘录**：「 *江南柳，叶小未成阴。* 」
 
-> 春江潮水连海平，海上明月共潮生。  
-> 滟滟随波千万里，何处春江无月明！  
-> 江流宛转绕芳甸，月照花林皆似霰。  
-> 空里流霜不觉飞，汀上白沙看不见。  
-> 江天一色无纤尘，皎皎空中孤月轮。  
-> 江畔何人初见月，江月何年初照人？  
-
-<details><summary>📖 展开阅读余下 12 句（全诗共 18 句）</summary>
-
-> 人生代代无穷已，江月年年只相似。  
-> 不知江月待何人，但见长江送流水。  
-> 白云一片去悠悠，青枫浦上不胜愁。  
-> 谁家今夜扁舟子，何处相思明月楼？  
-> 可怜楼上月徘徊，应照离人妆镜台。  
-> 玉户帘中卷不去，捣衣砧上拂还来。  
-> 此时相望不相闻，愿逐月华流照君。  
-> 鸿雁长飞光不度，鱼龙潜跃水成文。  
-> 昨夜闲潭梦落花，可怜春半不还家。  
-> 江水流春去欲尽，江潭落月复西斜。  
-> 斜月沉沉藏海雾，碣石潇湘无限路。  
-> 不知乘月几人归，落月摇情满江树。  
-
-</details>
+> 江南柳，叶小未成阴。人为丝轻那忍折，莺嫌枝嫩不胜吟。留著待春深。  
+> 十四五，闲抱琵琶寻。阶上簸钱阶下走，恁时相见早留心。何况到如今。
 
 ---
 
@@ -106,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 18 天 | 18 篇 | 18 条 | 18 首 | 18 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 19 天 | 19 篇 | 19 条 | 19 首 | 19 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |

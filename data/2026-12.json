@@ -588,5 +588,38 @@
       "summary": "江流宛转绕芳甸，月照花林皆似霰。",
       "tags": []
     }
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "quote": {
+      "english": "The longest night of the year is already turning.",
+      "chinese": "一年中最长的夜，已经开始转向白天。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png"
+    },
+    "bing": {
+      "title": "班夫的美景",
+      "story": "梦莲湖，班夫国家公园，加拿大",
+      "author": "© sara_winter/Getty Images",
+      "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "我除了投三分，就什么都没有了……",
+      "from": "灌篮高手",
+      "from_who": "",
+      "category": "动画"
+    },
+    "poem": {
+      "title": "望江南·江南柳",
+      "dynasty": "宋代",
+      "author": "欧阳修",
+      "content": "江南柳，叶小未成阴。人为丝轻那忍折，莺嫌枝嫩不胜吟。留著待春深。\n十四五，闲抱琵琶寻。阶上簸钱阶下走，恁时相见早留心。何况到如今。",
+      "summary": "江南柳，叶小未成阴。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }
