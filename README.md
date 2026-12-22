@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-391_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-389_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十三-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--21-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-392_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-390_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十四-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--22-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-21 · 星期一 · 丙午马年 冬月十三
+### 🗓️ 2026-12-22 · 星期二 · 丙午马年 冬月十四 &nbsp;`🌿 冬至`
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg" alt="班夫的美景 (2026-12-21)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg" alt="最长之夜的金色光芒 (2026-12-22)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 班夫的美景**
+**📍 最长之夜的金色光芒**
 
-> 梦莲湖，班夫国家公园，加拿大
+> 七孔桥，昆明湖，颐和园，北京，中国
 
-📷 *© sara_winter/Getty Images*
+📷 *© bingdian/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,35 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **The longest night of the year is already turning.**
+> **Winter solstice: the longest night rolls out the returning light.**
 >
-> 一年中最长的夜，已经开始转向白天。
+> 冬至：最长的夜，铺好了光的归途。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/9f538483eb768017f5b840b1de93f01d.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png" alt="每日一句 (2026-12-21)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png" alt="每日一句 (2026-12-22)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `动画`
+#### 💬 每日一言 `诗词`
 
-> 「 我除了投三分，就什么都没有了…… 」
+> 「 皑如山上雪，皎若云间月。 」
 >
-> <p align="right">—— 《灌篮高手》</p>
+> <p align="right">—— 卓文君 · 《白头吟》</p>
 
-#### 📜 每日诗词 &nbsp;`#白天`
+#### 📜 每日诗词 &nbsp;`#冬`
 
-**《望江南·江南柳》** · 〔宋代〕欧阳修
+**《元旦口占用柳亚子怀人韵》** · 〔近代〕董必武
 
-✨ **名句摘录**：「 *江南柳，叶小未成阴。* 」
+✨ **名句摘录**：「 *共庆新年笑语哗，红岩士女赠梅花。* 」
 
-> 江南柳，叶小未成阴。人为丝轻那忍折，莺嫌枝嫩不胜吟。留著待春深。  
-> 十四五，闲抱琵琶寻。阶上簸钱阶下走，恁时相见早留心。何况到如今。
+> 共庆新年笑语哗，红岩士女赠梅花。  
+> 举杯互敬屠苏酒，散席分尝胜利茶。  
+> 只有精忠能报国，更无乐土可为家。  
+> 陪都歌舞迎佳节，遥祝延安景物华。
 
 ---
 
@@ -85,7 +87,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 19 天 | 19 篇 | 19 条 | 19 首 | 19 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 20 天 | 20 篇 | 20 条 | 20 首 | 20 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
