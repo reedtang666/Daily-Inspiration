@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **392** 天 · 每日一句 **380** 篇 · 每日一言 **392** 条 · 每日诗词 **390** 首 · 必应壁纸 **75** 张  
+> 📊 累计打卡 **393** 天 · 每日一句 **381** 篇 · 每日一言 **393** 条 · 每日诗词 **391** 首 · 必应壁纸 **76** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 20 天 | 20 篇 | 20 条 | 20 首 | 20 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 21 天 | 21 篇 | 21 条 | 21 首 | 21 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,66 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 20 天）
+## 📅 2026-12 当月灵感记录（共 21 天）
+
+### 🗓️ 2026-12-23 · 星期三 · 丙午马年 冬月十五
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg" alt="披上璀璨灯饰 (2026-12-23)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 披上璀璨灯饰**
+
+> 穹顶餐厅，爱丁堡，苏格兰
+
+📷 *© Chris Mitchell Photography/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **Dumplings in the pot, and the year feels held.**
+>
+> 锅里的饺子翻滚，一年被稳稳接住。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/647cd75f4effd9a270c315d90ed74056.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png" alt="每日一句 (2026-12-23)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `原创`
+
+> 「 不见晴日争与夕，天阴四处皆萧景，近冰点，入隆冬。 」
+>
+> <p align="right">—— storm1614 · 《storm1614》</p>
+
+#### 📜 每日诗词 &nbsp;`#白天`
+
+**《浣溪沙·江村道中》** · 〔宋代〕范成大
+
+✨ **名句摘录**：「 *浓雾知秋晨气润，薄云遮日午阴凉，不须飞盖护戎装。* 」
+
+> 十里西畴熟稻香，槿花篱落竹丝长，垂垂山果挂青黄。  
+> 浓雾知秋晨气润，薄云遮日午阴凉，不须飞盖护戎装。  
+
+---
 
 ### 🗓️ 2026-12-22 · 星期二 · 丙午马年 冬月十四 &nbsp;`🌿 冬至`
 

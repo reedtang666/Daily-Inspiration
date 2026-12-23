@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-392_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-390_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十四-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--22-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-393_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-391_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十五-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--23-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-22 · 星期二 · 丙午马年 冬月十四 &nbsp;`🌿 冬至`
+### 🗓️ 2026-12-23 · 星期三 · 丙午马年 冬月十五
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg" alt="最长之夜的金色光芒 (2026-12-22)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg" alt="披上璀璨灯饰 (2026-12-23)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 最长之夜的金色光芒**
+**📍 披上璀璨灯饰**
 
-> 七孔桥，昆明湖，颐和园，北京，中国
+> 穹顶餐厅，爱丁堡，苏格兰
 
-📷 *© bingdian/Getty Images*
+📷 *© Chris Mitchell Photography/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg)
 
 </td>
 </tr>
@@ -49,35 +49,33 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Winter solstice: the longest night rolls out the returning light.**
+> **Dumplings in the pot, and the year feels held.**
 >
-> 冬至：最长的夜，铺好了光的归途。
+> 锅里的饺子翻滚，一年被稳稳接住。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/9f538483eb768017f5b840b1de93f01d.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/647cd75f4effd9a270c315d90ed74056.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png" alt="每日一句 (2026-12-22)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png" alt="每日一句 (2026-12-23)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `诗词`
+#### 💬 每日一言 `原创`
 
-> 「 皑如山上雪，皎若云间月。 」
+> 「 不见晴日争与夕，天阴四处皆萧景，近冰点，入隆冬。 」
 >
-> <p align="right">—— 卓文君 · 《白头吟》</p>
+> <p align="right">—— storm1614 · 《storm1614》</p>
 
-#### 📜 每日诗词 &nbsp;`#冬`
+#### 📜 每日诗词 &nbsp;`#白天`
 
-**《元旦口占用柳亚子怀人韵》** · 〔近代〕董必武
+**《浣溪沙·江村道中》** · 〔宋代〕范成大
 
-✨ **名句摘录**：「 *共庆新年笑语哗，红岩士女赠梅花。* 」
+✨ **名句摘录**：「 *浓雾知秋晨气润，薄云遮日午阴凉，不须飞盖护戎装。* 」
 
-> 共庆新年笑语哗，红岩士女赠梅花。  
-> 举杯互敬屠苏酒，散席分尝胜利茶。  
-> 只有精忠能报国，更无乐土可为家。  
-> 陪都歌舞迎佳节，遥祝延安景物华。
+> 十里西畴熟稻香，槿花篱落竹丝长，垂垂山果挂青黄。  
+> 浓雾知秋晨气润，薄云遮日午阴凉，不须飞盖护戎装。
 
 ---
 
@@ -87,7 +85,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 20 天 | 20 篇 | 20 条 | 20 首 | 20 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 21 天 | 21 篇 | 21 条 | 21 首 | 21 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |

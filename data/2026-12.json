@@ -654,5 +654,38 @@
         "冬"
       ]
     }
+  },
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "quote": {
+      "english": "Dumplings in the pot, and the year feels held.",
+      "chinese": "锅里的饺子翻滚，一年被稳稳接住。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/647cd75f4effd9a270c315d90ed74056.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png"
+    },
+    "bing": {
+      "title": "披上璀璨灯饰",
+      "story": "穹顶餐厅，爱丁堡，苏格兰",
+      "author": "© Chris Mitchell Photography/Getty Images",
+      "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "不见晴日争与夕，天阴四处皆萧景，近冰点，入隆冬。",
+      "from": "storm1614",
+      "from_who": "storm1614",
+      "category": "原创"
+    },
+    "poem": {
+      "title": "浣溪沙·江村道中",
+      "dynasty": "宋代",
+      "author": "范成大",
+      "content": "十里西畴熟稻香，槿花篱落竹丝长，垂垂山果挂青黄。\n浓雾知秋晨气润，薄云遮日午阴凉，不须飞盖护戎装。",
+      "summary": "浓雾知秋晨气润，薄云遮日午阴凉，不须飞盖护戎装。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }
