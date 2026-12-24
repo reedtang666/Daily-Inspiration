@@ -687,5 +687,38 @@
         "白天"
       ]
     }
+  },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "quote": {
+      "english": "We read to know we are not alone.",
+      "chinese": "我们阅读，是为了知道自己并不孤独。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/33e83bab8b2754bfa0216bca7353d258.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png"
+    },
+    "bing": {
+      "title": "圣诞节前夜",
+      "story": "圣诞集市上的雪花球，萨尔茨堡，奥地利",
+      "author": "© George Pachantouris/Getty Images",
+      "copyright": "圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "有朝一日，是否会有人纪念他们。",
+      "from": "«纪念之日»，TNO启示录事件",
+      "from_who": "The New Order:Last Days of Europe",
+      "category": "游戏"
+    },
+    "poem": {
+      "title": "端午",
+      "dynasty": "唐代",
+      "author": "李隆基",
+      "content": "端午临中夏，时清日复长。\n盐梅已佐鼎，曲糵且传觞。\n事古人留迹，年深缕积长。\n当轩知槿茂，向水觉芦香。\n亿兆同归寿，群公共保昌。\n忠贞如不替，贻厥后昆芳。",
+      "summary": "端午临中夏，时清日复长。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }

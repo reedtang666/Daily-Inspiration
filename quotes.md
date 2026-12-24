@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **393** 天 · 每日一句 **381** 篇 · 每日一言 **393** 条 · 每日诗词 **391** 首 · 必应壁纸 **76** 张  
+> 📊 累计打卡 **394** 天 · 每日一句 **382** 篇 · 每日一言 **394** 条 · 每日诗词 **392** 首 · 必应壁纸 **77** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 21 天 | 21 篇 | 21 条 | 21 首 | 21 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 22 天 | 22 篇 | 22 条 | 22 首 | 22 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,70 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 21 天）
+## 📅 2026-12 当月灵感记录（共 22 天）
+
+### 🗓️ 2026-12-24 · 星期四 · 丙午马年 冬月十六
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg" alt="圣诞节前夜 (2026-12-24)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 圣诞节前夜**
+
+> 圣诞集市上的雪花球，萨尔茨堡，奥地利
+
+📷 *© George Pachantouris/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **We read to know we are not alone.**
+>
+> 我们阅读，是为了知道自己并不孤独。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/33e83bab8b2754bfa0216bca7353d258.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png" alt="每日一句 (2026-12-24)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `游戏`
+
+> 「 有朝一日，是否会有人纪念他们。 」
+>
+> <p align="right">—— The New Order:Last Days of Europe · 《«纪念之日»，TNO启示录事件》</p>
+
+#### 📜 每日诗词 &nbsp;`#白天`
+
+**《端午》** · 〔唐代〕李隆基
+
+✨ **名句摘录**：「 *端午临中夏，时清日复长。* 」
+
+> 端午临中夏，时清日复长。  
+> 盐梅已佐鼎，曲糵且传觞。  
+> 事古人留迹，年深缕积长。  
+> 当轩知槿茂，向水觉芦香。  
+> 亿兆同归寿，群公共保昌。  
+> 忠贞如不替，贻厥后昆芳。  
+
+---
 
 ### 🗓️ 2026-12-23 · 星期三 · 丙午马年 冬月十五
 
