@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-394_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-392_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十六-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--24-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-395_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-393_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十七-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--25-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-24 · 星期四 · 丙午马年 冬月十六
+### 🗓️ 2026-12-25 · 星期五 · 丙午马年 冬月十七
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg" alt="圣诞节前夜 (2026-12-24)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg" alt="节日快乐！ (2026-12-25)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 圣诞节前夜**
+**📍 节日快乐！**
 
-> 圣诞集市上的雪花球，萨尔茨堡，奥地利
+> 冬日里的驯鹿，拉普兰大区，芬兰
 
-📷 *© George Pachantouris/Getty Images*
+📷 *© Oliver Borchert/Shutterstock*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
 
 </td>
 </tr>
@@ -49,37 +49,54 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **We read to know we are not alone.**
+> **May you gather the courage to greet the new sun.**
 >
-> 我们阅读，是为了知道自己并不孤独。
+> 愿你攒足勇气，迎接新的太阳。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/33e83bab8b2754bfa0216bca7353d258.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/82bcad575fcfe54cfe823d9fa6072c28.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png" alt="每日一句 (2026-12-24)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png" alt="每日一句 (2026-12-25)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `游戏`
+#### 💬 每日一言 `诗词`
 
-> 「 有朝一日，是否会有人纪念他们。 」
+> 「 咬定青山不放松，立根原在破岩中。 」
 >
-> <p align="right">—— The New Order:Last Days of Europe · 《«纪念之日»，TNO启示录事件》</p>
+> <p align="right">—— 郑燮 · 《竹石》</p>
 
-#### 📜 每日诗词 &nbsp;`#白天`
+#### 📜 每日诗词
 
-**《端午》** · 〔唐代〕李隆基
+**《春江花月夜》** · 〔唐代〕张若虚
 
-✨ **名句摘录**：「 *端午临中夏，时清日复长。* 」
+✨ **名句摘录**：「 *谁家今夜扁舟子，何处相思明月楼？* 」
 
-> 端午临中夏，时清日复长。  
-> 盐梅已佐鼎，曲糵且传觞。  
-> 事古人留迹，年深缕积长。  
-> 当轩知槿茂，向水觉芦香。  
-> 亿兆同归寿，群公共保昌。  
-> 忠贞如不替，贻厥后昆芳。
+> 春江潮水连海平，海上明月共潮生。  
+> 滟滟随波千万里，何处春江无月明！  
+> 江流宛转绕芳甸，月照花林皆似霰。  
+> 空里流霜不觉飞，汀上白沙看不见。  
+> 江天一色无纤尘，皎皎空中孤月轮。  
+> 江畔何人初见月，江月何年初照人？  
+
+<details><summary>📖 展开阅读余下 12 句（全诗共 18 句）</summary>
+
+> 人生代代无穷已，江月年年只相似。  
+> 不知江月待何人，但见长江送流水。  
+> 白云一片去悠悠，青枫浦上不胜愁。  
+> 谁家今夜扁舟子，何处相思明月楼？  
+> 可怜楼上月徘徊，应照离人妆镜台。  
+> 玉户帘中卷不去，捣衣砧上拂还来。  
+> 此时相望不相闻，愿逐月华流照君。  
+> 鸿雁长飞光不度，鱼龙潜跃水成文。  
+> 昨夜闲潭梦落花，可怜春半不还家。  
+> 江水流春去欲尽，江潭落月复西斜。  
+> 斜月沉沉藏海雾，碣石潇湘无限路。  
+> 不知乘月几人归，落月摇情满江树。  
+
+</details>
 
 ---
 
@@ -89,7 +106,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 22 天 | 22 篇 | 22 条 | 22 首 | 22 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 23 天 | 23 篇 | 23 条 | 23 首 | 23 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |

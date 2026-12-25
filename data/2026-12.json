@@ -720,5 +720,36 @@
         "白天"
       ]
     }
+  },
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "quote": {
+      "english": "May you gather the courage to greet the new sun.",
+      "chinese": "愿你攒足勇气，迎接新的太阳。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/82bcad575fcfe54cfe823d9fa6072c28.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png"
+    },
+    "bing": {
+      "title": "节日快乐！",
+      "story": "冬日里的驯鹿，拉普兰大区，芬兰",
+      "author": "© Oliver Borchert/Shutterstock",
+      "copyright": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "咬定青山不放松，立根原在破岩中。",
+      "from": "竹石",
+      "from_who": "郑燮",
+      "category": "诗词"
+    },
+    "poem": {
+      "title": "春江花月夜",
+      "dynasty": "唐代",
+      "author": "张若虚",
+      "content": "春江潮水连海平，海上明月共潮生。\n滟滟随波千万里，何处春江无月明！\n江流宛转绕芳甸，月照花林皆似霰。\n空里流霜不觉飞，汀上白沙看不见。\n江天一色无纤尘，皎皎空中孤月轮。\n江畔何人初见月，江月何年初照人？\n人生代代无穷已，江月年年只相似。\n不知江月待何人，但见长江送流水。\n白云一片去悠悠，青枫浦上不胜愁。\n谁家今夜扁舟子，何处相思明月楼？\n可怜楼上月徘徊，应照离人妆镜台。\n玉户帘中卷不去，捣衣砧上拂还来。\n此时相望不相闻，愿逐月华流照君。\n鸿雁长飞光不度，鱼龙潜跃水成文。\n昨夜闲潭梦落花，可怜春半不还家。\n江水流春去欲尽，江潭落月复西斜。\n斜月沉沉藏海雾，碣石潇湘无限路。\n不知乘月几人归，落月摇情满江树。",
+      "summary": "谁家今夜扁舟子，何处相思明月楼？",
+      "tags": []
+    }
   }
 }
