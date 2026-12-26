@@ -751,5 +751,38 @@
       "summary": "谁家今夜扁舟子，何处相思明月楼？",
       "tags": []
     }
+  },
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "quote": {
+      "english": "The colder it gets, the more you appreciate the weight of warmth.",
+      "chinese": "越是寒冷，越能体会温暖的重量。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/6473e04fa15c44f6a0e3836b14b0a413.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/87cd9df4030e79417e2a721eddf15a4e.png"
+    },
+    "bing": {
+      "title": "去户外透透气",
+      "story": "峰区国家公园，德比郡，英格兰",
+      "author": "© Pete Rowbottom/Getty Images",
+      "copyright": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "你知道什么叫幸福嘛？幸福就是拍拍手。",
+      "from": "哔哩哔哩",
+      "from_who": "我是皮皮参",
+      "category": "网络"
+    },
+    "poem": {
+      "title": "春游湖",
+      "dynasty": "宋代",
+      "author": "徐俯",
+      "content": "双飞燕子几时回，夹岸桃花蘸水开。\n春雨断桥人不渡，小舟撑出柳阴来。",
+      "summary": "春雨断桥人不渡，小舟撑出柳阴来。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }
