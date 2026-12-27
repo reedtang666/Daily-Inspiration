@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **396** 天 · 每日一句 **384** 篇 · 每日一言 **396** 条 · 每日诗词 **394** 首 · 必应壁纸 **79** 张  
+> 📊 累计打卡 **397** 天 · 每日一句 **385** 篇 · 每日一言 **397** 条 · 每日诗词 **395** 首 · 必应壁纸 **80** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 24 天 | 24 篇 | 24 条 | 24 首 | 24 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 25 天 | 25 篇 | 25 条 | 25 首 | 25 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,68 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 24 天）
+## 📅 2026-12 当月灵感记录（共 25 天）
+
+### 🗓️ 2026-12-27 · 星期日 · 丙午马年 冬月十九
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg" alt="冰山诞生的地方 (2026-12-27)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 冰山诞生的地方**
+
+> 北极光，伊卢利萨特上空，格陵兰岛
+
+📷 *© nevereverro/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **Open the curtains; the winter sun kept its promise.**
+>
+> 拉开窗帘，冬日的太阳守约而至。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/f444ae49357e7a8be129838566b03c08.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png" alt="每日一句 (2026-12-27)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `诗词`
+
+> 「 山有榛，隰有苓。云谁之思？西方美人。 」
+>
+> <p align="right">—— 佚名 · 《邶风·简兮》</p>
+
+#### 📜 每日诗词 &nbsp;`#白天`
+
+**《登金陵凤凰台》** · 〔唐代〕李白
+
+✨ **名句摘录**：「 *总为浮云能蔽日，长安不见使人愁。* 」
+
+> 凤凰台上凤凰游，凤去台空江自流。  
+> 吴宫花草埋幽径，晋代衣冠成古丘。  
+> 三山半落青天外，二水中分白鹭洲。  
+> 总为浮云能蔽日，长安不见使人愁。  
+
+---
 
 ### 🗓️ 2026-12-26 · 星期六 · 丙午马年 冬月十八
 

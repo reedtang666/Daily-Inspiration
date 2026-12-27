@@ -784,5 +784,38 @@
         "白天"
       ]
     }
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "quote": {
+      "english": "Open the curtains; the winter sun kept its promise.",
+      "chinese": "拉开窗帘，冬日的太阳守约而至。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/f444ae49357e7a8be129838566b03c08.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png"
+    },
+    "bing": {
+      "title": "冰山诞生的地方",
+      "story": "北极光，伊卢利萨特上空，格陵兰岛",
+      "author": "© nevereverro/Getty Images",
+      "copyright": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "山有榛，隰有苓。云谁之思？西方美人。",
+      "from": "邶风·简兮",
+      "from_who": "佚名",
+      "category": "诗词"
+    },
+    "poem": {
+      "title": "登金陵凤凰台",
+      "dynasty": "唐代",
+      "author": "李白",
+      "content": "凤凰台上凤凰游，凤去台空江自流。\n吴宫花草埋幽径，晋代衣冠成古丘。\n三山半落青天外，二水中分白鹭洲。\n总为浮云能蔽日，长安不见使人愁。",
+      "summary": "总为浮云能蔽日，长安不见使人愁。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }

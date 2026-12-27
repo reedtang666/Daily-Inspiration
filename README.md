@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-396_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-394_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十八-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--26-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-397_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-395_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月十九-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--27-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-26 · 星期六 · 丙午马年 冬月十八
+### 🗓️ 2026-12-27 · 星期日 · 丙午马年 冬月十九
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg" alt="去户外透透气 (2026-12-26)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg" alt="冰山诞生的地方 (2026-12-27)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 去户外透透气**
+**📍 冰山诞生的地方**
 
-> 峰区国家公园，德比郡，英格兰
+> 北极光，伊卢利萨特上空，格陵兰岛
 
-📷 *© Pete Rowbottom/Getty Images*
+📷 *© nevereverro/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
 
 </td>
 </tr>
@@ -49,33 +49,35 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **The colder it gets, the more you appreciate the weight of warmth.**
+> **Open the curtains; the winter sun kept its promise.**
 >
-> 越是寒冷，越能体会温暖的重量。
+> 拉开窗帘，冬日的太阳守约而至。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/6473e04fa15c44f6a0e3836b14b0a413.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/87cd9df4030e79417e2a721eddf15a4e.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/f444ae49357e7a8be129838566b03c08.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/87cd9df4030e79417e2a721eddf15a4e.png" alt="每日一句 (2026-12-26)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png" alt="每日一句 (2026-12-27)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `网络`
+#### 💬 每日一言 `诗词`
 
-> 「 你知道什么叫幸福嘛？幸福就是拍拍手。 」
+> 「 山有榛，隰有苓。云谁之思？西方美人。 」
 >
-> <p align="right">—— 我是皮皮参 · 《哔哩哔哩》</p>
+> <p align="right">—— 佚名 · 《邶风·简兮》</p>
 
 #### 📜 每日诗词 &nbsp;`#白天`
 
-**《春游湖》** · 〔宋代〕徐俯
+**《登金陵凤凰台》** · 〔唐代〕李白
 
-✨ **名句摘录**：「 *春雨断桥人不渡，小舟撑出柳阴来。* 」
+✨ **名句摘录**：「 *总为浮云能蔽日，长安不见使人愁。* 」
 
-> 双飞燕子几时回，夹岸桃花蘸水开。  
-> 春雨断桥人不渡，小舟撑出柳阴来。
+> 凤凰台上凤凰游，凤去台空江自流。  
+> 吴宫花草埋幽径，晋代衣冠成古丘。  
+> 三山半落青天外，二水中分白鹭洲。  
+> 总为浮云能蔽日，长安不见使人愁。
 
 ---
 
@@ -85,7 +87,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 24 天 | 24 篇 | 24 条 | 24 首 | 24 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 25 天 | 25 篇 | 25 条 | 25 首 | 25 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
