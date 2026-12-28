@@ -817,5 +817,38 @@
         "白天"
       ]
     }
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "quote": {
+      "english": "The year is packing its bags, slowly and kindly.",
+      "chinese": "一年正在收拾行囊，缓慢而温柔。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/33610bd3558ff35bc7bbc875f3ff62bb.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/a1c913924fe2f59869e2b92d3cd501e6.png"
+    },
+    "bing": {
+      "title": "砂岩上的雕刻",
+      "story": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度",
+      "author": "© ImagesofIndia/Shutterstock",
+      "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "起来！歌唱！我们走向胜利！",
+      "from": "团结人民永不被击溃",
+      "from_who": "",
+      "category": "网易云"
+    },
+    "poem": {
+      "title": "鹧鸪天·雪照山城玉指寒",
+      "dynasty": "宋代",
+      "author": "刘著",
+      "content": "雪照山城玉指寒，一声羌管怨楼间。江南几度梅花发，人在天涯鬓已斑。\n星点点，月团团。倒流河汉入杯盘。翰林风月三千首，寄与吴姬忍泪看。",
+      "summary": "江南几度梅花发，人在天涯鬓已斑。",
+      "tags": [
+        "冬"
+      ]
+    }
   }
 }
