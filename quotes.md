@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **399** 天 · 每日一句 **387** 篇 · 每日一言 **399** 条 · 每日诗词 **397** 首 · 必应壁纸 **82** 张  
+> 📊 累计打卡 **400** 天 · 每日一句 **388** 篇 · 每日一言 **400** 条 · 每日诗词 **398** 首 · 必应壁纸 **83** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 27 天 | 27 篇 | 27 条 | 27 首 | 27 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 28 天 | 28 篇 | 28 条 | 28 首 | 28 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
@@ -25,7 +25,68 @@
 
 ---
 
-## 📅 2026-12 当月灵感记录（共 27 天）
+## 📅 2026-12 当月灵感记录（共 28 天）
+
+### 🗓️ 2026-12-30 · 星期三 · 丙午马年 冬月廿二
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg" alt="云端堡垒 (2026-12-30)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 云端堡垒**
+
+> 卡拉肖堡，阿布鲁佐大区，意大利
+
+📷 *© Robert Harding/Adobe Stock*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **Tomorrow is a blank page with better weather.**
+>
+> 明天是一张空白页，天气会更好。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/adb837b1d11363d409dd138406fd2d68.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png" alt="每日一句 (2026-12-30)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `机灵`
+
+> 「 一是奇数，二是偶数，三是质数，斯是陋室，惟吾德馨。 」
+>
+> <p align="right">—— 《网络》</p>
+
+#### 📜 每日诗词 &nbsp;`#白天`
+
+**《汉江临泛 / 汉江临眺》** · 〔唐代〕王维
+
+✨ **名句摘录**：「 *襄阳好风日，留醉与山翁。* 」
+
+> 楚塞三湘接，荆门九派通。  
+> 江流天地外，山色有无中。  
+> 郡邑浮前浦，波澜动远空。  
+> 襄阳好风日，留醉与山翁。  
+
+---
 
 ### 🗓️ 2026-12-29 · 星期二 · 丙午马年 冬月廿一
 

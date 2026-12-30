@@ -881,5 +881,38 @@
       "summary": "不知江月待何人，但见长江送流水。",
       "tags": []
     }
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "quote": {
+      "english": "Tomorrow is a blank page with better weather.",
+      "chinese": "明天是一张空白页，天气会更好。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/adb837b1d11363d409dd138406fd2d68.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png"
+    },
+    "bing": {
+      "title": "云端堡垒",
+      "story": "卡拉肖堡，阿布鲁佐大区，意大利",
+      "author": "© Robert Harding/Adobe Stock",
+      "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "一是奇数，二是偶数，三是质数，斯是陋室，惟吾德馨。",
+      "from": "网络",
+      "from_who": "",
+      "category": "机灵"
+    },
+    "poem": {
+      "title": "汉江临泛 / 汉江临眺",
+      "dynasty": "唐代",
+      "author": "王维",
+      "content": "楚塞三湘接，荆门九派通。\n江流天地外，山色有无中。\n郡邑浮前浦，波澜动远空。\n襄阳好风日，留醉与山翁。",
+      "summary": "襄阳好风日，留醉与山翁。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }
