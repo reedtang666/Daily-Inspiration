@@ -10,7 +10,7 @@
 <!-- TODAY_BOARD_START -->
 <div align="center">
 
-![累计打卡](https://img.shields.io/badge/累计打卡-400_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-398_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月廿二-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--30-f97316?style=for-the-badge&logo=clockify)
+![累计打卡](https://img.shields.io/badge/累计打卡-401_天-2ea44f?style=for-the-badge&logo=github) ![收录诗词](https://img.shields.io/badge/收录诗词-399_首-0969da?style=for-the-badge&logo=bookstack) ![农历岁次](https://img.shields.io/badge/岁次-丙午马年_冬月廿三-8b5cf6?style=for-the-badge) ![最近更新](https://img.shields.io/badge/最近更新-2026--12--31-f97316?style=for-the-badge&logo=clockify)
 
 **[🌟 今日看板](#-今日灵感看板)** &nbsp;·&nbsp; **[📅 当月精选合集](quotes.md)** &nbsp;·&nbsp; **[🗂️ 历史月度归档](#️-历史月度归档)** &nbsp;·&nbsp; **[✨ 核心功能](#-核心功能)** &nbsp;·&nbsp; **[🚀 快速部署](#-快速开始5-分钟部署)**
 
@@ -20,24 +20,24 @@
 
 ## 🌟 今日灵感看板
 
-### 🗓️ 2026-12-30 · 星期三 · 丙午马年 冬月廿二
+### 🗓️ 2026-12-31 · 星期四 · 丙午马年 冬月廿三
 
 #### 🌄 必应每日壁纸
 
 <table>
 <tr>
 <td width="55%" align="center" valign="middle">
-<img src="https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg" alt="云端堡垒 (2026-12-30)" width="420" />
+<img src="https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg" alt="再见，2026！ (2026-12-31)" width="420" />
 </td>
 <td width="45%" valign="middle">
 
-**📍 云端堡垒**
+**📍 再见，2026！**
 
-> 卡拉肖堡，阿布鲁佐大区，意大利
+> 跨年夜午夜的大本钟，伦敦，英格兰
 
-📷 *© Robert Harding/Adobe Stock*
+📷 *© oversnap/Getty Images*
 
-[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg)
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)
 
 </td>
 </tr>
@@ -49,35 +49,35 @@
 <tr>
 <td width="65%" valign="middle">
 
-> **Tomorrow is a blank page with better weather.**
+> **Whatever happens tomorrow, we have had today.**
 >
-> 明天是一张空白页，天气会更好。
+> 无论明天如何，我们已经拥有了今天。
 
-[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/adb837b1d11363d409dd138406fd2d68.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png)
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/40d2f5e037e1d8918d5e32c8b024c576.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/8ffa4d8260a8f2bdf48b0a94e2a22b45.png)
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png" alt="每日一句 (2026-12-30)" width="240" />
+<img src="https://staticedu-wps-cache.iciba.com/image/8ffa4d8260a8f2bdf48b0a94e2a22b45.png" alt="每日一句 (2026-12-31)" width="240" />
 </td>
 </tr>
 </table>
 
-#### 💬 每日一言 `机灵`
+#### 💬 每日一言 `漫画`
 
-> 「 一是奇数，二是偶数，三是质数，斯是陋室，惟吾德馨。 」
+> 「 当连自己的路途也看不见时，人便不该不理一切地疯狂奔跑。 」
 >
-> <p align="right">—— 《网络》</p>
+> <p align="right">—— 蓝梦 · 《海虎Ⅱ》</p>
 
-#### 📜 每日诗词 &nbsp;`#白天`
+#### 📜 每日诗词 &nbsp;`#冬`
 
-**《汉江临泛 / 汉江临眺》** · 〔唐代〕王维
+**《次韵陆佥宪元日春晴》** · 〔明代〕王守仁
 
-✨ **名句摘录**：「 *襄阳好风日，留醉与山翁。* 」
+✨ **名句摘录**：「 *城里夕阳城外雪，相将十里异阴晴。* 」
 
-> 楚塞三湘接，荆门九派通。  
-> 江流天地外，山色有无中。  
-> 郡邑浮前浦，波澜动远空。  
-> 襄阳好风日，留醉与山翁。
+> 城里夕阳城外雪，相将十里异阴晴。  
+> 也知造物曾何意，底事人心苦未平。  
+> 柏府楼台衔倒影，茅茨松竹泻寒声。  
+> 布衾莫谩愁僵卧，积素还多达曙明。
 
 ---
 
@@ -87,7 +87,7 @@
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026-12** | 28 天 | 28 篇 | 28 条 | 28 首 | 28 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
+| **2026-12** | 29 天 | 29 篇 | 29 条 | 29 首 | 29 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
 | **2026-09** | 30 天 | 30 篇 | 30 条 | 30 首 | 0 张 | [📂 查看 2026-09 归档](archives/2026-09.md) |
