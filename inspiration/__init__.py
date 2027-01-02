@@ -1,0 +1,1 @@
+"""Daily-Inspiration modular package."""

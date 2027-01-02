@@ -804,7 +804,12 @@
   },
   "2026-10-28": {
     "date": "2026-10-28",
-    "quote": null,
+    "quote": {
+      "english": "Autumn asks for nothing but shows us everything.",
+      "chinese": "秋天一无所求，却把一切都展现给我们。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/13ac56213da47adeada47b3e7137d44e.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/9f730921a8d75ac562360dfb1a7925ec.png"
+    },
     "bing": {
       "title": "历史守望之地",
       "story": "库涅季采山城堡，波希米亚，捷克",
@@ -832,7 +837,12 @@
   },
   "2026-10-29": {
     "date": "2026-10-29",
-    "quote": null,
+    "quote": {
+      "english": "The quieter you become, the more you can hear.",
+      "chinese": "你越安静，能听见的就越多。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/d69f0c833f6c4287a375783d709962cd.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/dd03cc8a883a353359c34459ab93d729.png"
+    },
     "bing": {
       "title": "薄雾邂逅千年时光",
       "story": "立石，埃夫伯里，威尔特郡，英格兰",
@@ -860,7 +870,12 @@
   },
   "2026-10-30": {
     "date": "2026-10-30",
-    "quote": null,
+    "quote": {
+      "english": "Warm tea, cool air, and time that slows down.",
+      "chinese": "热茶、凉风，还有慢下来的时光。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/9047d33e34ac66cb3d85800711c182d5.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/2a27be655ef0f74fd6cf4686182e140c.png"
+    },
     "bing": {
       "title": "展翅高飞的时节",
       "story": "沙丘鹤，博斯克德尔阿帕奇国家野生动物保护区，新墨西哥州，美国",
@@ -888,7 +903,12 @@
   },
   "2026-10-31": {
     "date": "2026-10-31",
-    "quote": null,
+    "quote": {
+      "english": "Pumpkins glow, and the night learns to smile.",
+      "chinese": "南瓜亮起灯，夜学会了微笑。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/9702305bbc654001d82091ada4cbb9c3.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/f546c608708cb2877c6d007df5a60ee2.png"
+    },
     "bing": {
       "title": "往昔帝国的幽影",
       "story": "圣巴尔多禄茂教堂，法兰克福，德国",

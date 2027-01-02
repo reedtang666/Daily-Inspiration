@@ -1,10 +1,15 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
 .venv/
 venv/
-ENV/
 
-# macOS
+# Node / Frontend
+node_modules/
+dist/
+public/data/
+
+# OS & Editors
 .DS_Store
+.vscode/
+.idea/

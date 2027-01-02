@@ -1,7 +1,12 @@
 {
   "2026-11-01": {
     "date": "2026-11-01",
-    "quote": null,
+    "quote": {
+      "english": "Cold air sharpens the sky, and the heart follows.",
+      "chinese": "冷空气擦亮了天空，心也跟着清亮。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/e88ceadda129b67faf6f6f4ca9f1097b.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/af53a05d15905741aa990445896540c7.png"
+    },
     "bing": {
       "title": "林间迷雾",
       "story": "黑森林，巴登-符腾堡州，德国",
@@ -29,7 +34,12 @@
   },
   "2026-11-02": {
     "date": "2026-11-02",
-    "quote": null,
+    "quote": {
+      "english": "A warm scarf can hold a whole day's courage.",
+      "chinese": "一条暖围巾，能装下一整天的勇气。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/7baaeb0f9d80c30b8fd61385b48decbd.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/20984de05531728a21c234357012ac4a.png"
+    },
     "bing": {
       "title": "写在冰上的未来",
       "story": "北极熊和幼崽，哈得孙湾畔，马尼托巴省，加拿大",
@@ -57,7 +67,12 @@
   },
   "2026-11-03": {
     "date": "2026-11-03",
-    "quote": null,
+    "quote": {
+      "english": "Teach me the wonder of seeing things anew.",
+      "chinese": "教我怀着新奇重新看世界。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/7c54dffab0f0ca5eae4ac35ed2e2ed4b.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/098779d6bcd34e27b72be7b4a8ae447d.png"
+    },
     "bing": {
       "title": "群峰间的宁静",
       "story": "布莱埃斯湖，法内斯-塞内斯-布莱埃斯湖自然公园，多洛米蒂山脉，意大利",
@@ -85,7 +100,12 @@
   },
   "2026-11-04": {
     "date": "2026-11-04",
-    "quote": null,
+    "quote": {
+      "english": "A falling leaf is the tree letting go with grace.",
+      "chinese": "一片落叶，是树优雅的放手。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/191ec09e52ebf384f3dd85cbe789817b.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/327e267973ebceeb0036e87f9ab2d1d2.png"
+    },
     "bing": {
       "title": "泛舟如画秋林",
       "story": "五彩落羽杉间划船的人们，宣城，安徽省，中国",
@@ -113,7 +133,12 @@
   },
   "2026-11-05": {
     "date": "2026-11-05",
-    "quote": null,
+    "quote": {
+      "english": "Walk slowly, and the world walks with you.",
+      "chinese": "慢些走，世界会陪你同行。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/ee6c19c3be2523c8d43d5456652485d3.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/2cfb7f11331627559180973818d43f04.png"
+    },
     "bing": {
       "title": "向山巅再迈一步",
       "story": "石墙边的木制翻越梯，黑岩，湖区，英格兰",
@@ -142,7 +167,12 @@
   },
   "2026-11-06": {
     "date": "2026-11-06",
-    "quote": null,
+    "quote": {
+      "english": "The kettle sings the warmest song in winter.",
+      "chinese": "水壶唱着冬日最温暖的歌。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/203927eb765e93b6d5e0a3b5488bdcc0.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/2c50119e0afb8e9f9a59357c01dce977.png"
+    },
     "bing": {
       "title": "穿越毛伊岛的绿色隧道",
       "story": "竹林，皮皮维小径，哈莱亚卡拉国家公园，毛伊岛，夏威夷州，美国",
@@ -170,7 +200,12 @@
   },
   "2026-11-07": {
     "date": "2026-11-07",
-    "quote": null,
+    "quote": {
+      "english": "Winter arrives quietly, and the wind learns to bite.",
+      "chinese": "立冬悄然而至，风学会了凛冽。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/434b1abd1cd608bdb1562ecaad8e3817.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/79b715b0e2fd592e9029af7b6c968e78.png"
+    },
     "bing": {
       "title": "归来的草原巨兽",
       "story": "草原上的一头野牛，西奥多·罗斯福国家公园，北达科他州，美国",
@@ -198,7 +233,12 @@
   },
   "2026-11-08": {
     "date": "2026-11-08",
-    "quote": null,
+    "quote": {
+      "english": "A single lamp makes the whole street feel kind.",
+      "chinese": "一盏灯，就让整条街都变得温柔。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/dd97f48dab9dacc6560a96f27e7b9b8c.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/c29eaeab9f04f78373c0d4fbdec72e78.png"
+    },
     "bing": {
       "title": "光芒四射的节日",
       "story": "排灯节灯笼，孟买，马哈拉施特拉邦，印度",

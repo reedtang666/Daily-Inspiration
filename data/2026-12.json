@@ -1,4 +1,33 @@
 {
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "quote": {
+      "english": "December begins, and the year softens into white.",
+      "chinese": "十二月开始，一年渐渐变白变软。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/4900102fbfad34b6a3ef0fe833324ecb.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/f098358879de6a9fa6f44fc61705cd9e.png"
+    },
+    "bing": null,
+    "hitokoto": {
+      "content": "一辈子，能坚持做好一件事就很伟大了！",
+      "from": "网易云音乐",
+      "from_who": "柯钊",
+      "category": "网易云"
+    },
+    "poem": {
+      "title": "上林春令·十一月三十日见雪",
+      "dynasty": "宋代",
+      "author": "毛滂",
+      "content": "蝴蝶初翻帘绣。万玉女、齐回舞袖。落花飞絮蒙蒙，长忆著、灞桥别后。\n浓香斗帐自永漏。任满地、月深云厚。夜寒不近流苏，只怜他、后庭梅瘦。",
+      "summary": "夜寒不近流苏，只怜他、后庭梅瘦。",
+      "tags": [
+        "梅花",
+        "寒冷",
+        "冬",
+        "晚上"
+      ]
+    }
+  },
   "2026-12-02": {
     "date": "2026-12-02",
     "quote": {
@@ -425,6 +454,34 @@
       "summary": "鸣环曳履出长廊，为君秋夜捣衣裳。",
       "tags": [
         "晚上"
+      ]
+    }
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "quote": {
+      "english": "It is not in the stars to hold our destiny but in ourselves.",
+      "chinese": "掌握我们命运的不是星辰，而是我们自己。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/ed6dafc8136257ddec236d14baf7da07.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/893b784884b09c6133a11f8b91edcb21.png"
+    },
+    "bing": null,
+    "hitokoto": {
+      "content": "狂战似魔，深谋如鬼。",
+      "from": "三国杀 神司马懿",
+      "from_who": "",
+      "category": "游戏"
+    },
+    "poem": {
+      "title": "赠范晔诗",
+      "dynasty": "南北朝",
+      "author": "陆凯",
+      "content": "折花逢驿使，寄与陇头人。\n江南无所有，聊赠一枝春。",
+      "summary": "江南无所有，聊赠一枝春。",
+      "tags": [
+        "江南",
+        "梅花",
+        "华东"
       ]
     }
   },
