@@ -29,5 +29,38 @@
       "summary": "春江潮水连海平，海上明月共潮生。",
       "tags": []
     }
+  },
+  "2027-01-02": {
+    "date": "2027-01-02",
+    "quote": {
+      "english": "January light is thin, but it is honest.",
+      "chinese": "一月的光很薄，却很诚实。",
+      "tts_url": "https://staticedu-wps-cache.iciba.com/audio/dd248145a6f2c198d161dafe8a5fdddf.mp3",
+      "img_url": "https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png"
+    },
+    "bing": {
+      "title": "群峰挺立，湖光映照",
+      "story": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国",
+      "author": "© Roberto Moiola/Getty Images",
+      "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
+      "url_1080p": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg",
+      "url_4k": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg"
+    },
+    "hitokoto": {
+      "content": "千年后，锦城相吊，遇草堂翁。",
+      "from": "八声甘州·读诸葛武侯传",
+      "from_who": "王质",
+      "category": "诗词"
+    },
+    "poem": {
+      "title": "初夏即事",
+      "dynasty": "宋代",
+      "author": "王安石",
+      "content": "石梁茅屋有弯碕，流水溅溅度两陂。\n晴日暖风生麦气，绿阴幽草胜花时。",
+      "summary": "晴日暖风生麦气，绿阴幽草胜花时。",
+      "tags": [
+        "白天"
+      ]
+    }
   }
 }

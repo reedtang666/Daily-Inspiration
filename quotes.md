@@ -1,14 +1,14 @@
 # ✨ 每日灵感合集（Daily Inspiration）
 
 > ⏰ 自动更新于 GitHub Actions（北京时间每天 09:00 执行）  
-> 📊 累计打卡 **402** 天 · 每日一句 **390** 篇 · 每日一言 **402** 条 · 每日诗词 **400** 首 · 必应壁纸 **85** 张  
+> 📊 累计打卡 **403** 天 · 每日一句 **391** 篇 · 每日一言 **403** 条 · 每日诗词 **401** 首 · 必应壁纸 **86** 张  
 > 💡 为保证最佳阅读体验，本页仅展示**当月最新内容（按日期倒序）**，历史月份请通过下方归档表查阅。
 
 ## 🗂️ 历史月度归档索引
 
 | 月份 | 收录天数 | 每日一句 | 每日一言 | 每日诗词 | 必应壁纸 | 归档直达 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2027-01** | 1 天 | 1 篇 | 1 条 | 1 首 | 1 张 | [📂 查看 2027-01 归档](archives/2027-01.md) |
+| **2027-01** | 2 天 | 2 篇 | 2 条 | 2 首 | 2 张 | [📂 查看 2027-01 归档](archives/2027-01.md) |
 | **2026-12** | 29 天 | 29 篇 | 29 条 | 29 首 | 29 张 | [📂 查看 2026-12 归档](archives/2026-12.md) |
 | **2026-11** | 30 天 | 22 篇 | 30 条 | 30 首 | 30 张 | [📂 查看 2026-11 归档](archives/2026-11.md) |
 | **2026-10** | 31 天 | 27 篇 | 31 条 | 31 首 | 25 张 | [📂 查看 2026-10 归档](archives/2026-10.md) |
@@ -26,7 +26,66 @@
 
 ---
 
-## 📅 2027-01 当月灵感记录（共 1 天）
+## 📅 2027-01 当月灵感记录（共 2 天）
+
+### 🗓️ 2027-01-02 · 星期六 · 丙午马年 冬月廿五
+
+#### 🌄 必应每日壁纸
+
+<table>
+<tr>
+<td width="55%" align="center" valign="middle">
+<img src="https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg" alt="群峰挺立，湖光映照 (2027-01-02)" width="420" />
+</td>
+<td width="45%" valign="middle">
+
+**📍 群峰挺立，湖光映照**
+
+> 倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国
+
+📷 *© Roberto Moiola/Getty Images*
+
+[🖼️ 1080P 高清壁纸](https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg) &nbsp;｜&nbsp; [💎 4K 原图 (UHD)](https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg)
+
+</td>
+</tr>
+</table>
+
+#### 📚 每日一句
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+> **January light is thin, but it is honest.**
+>
+> 一月的光很薄，却很诚实。
+
+[🎧 点击收听原声](https://staticedu-wps-cache.iciba.com/audio/dd248145a6f2c198d161dafe8a5fdddf.mp3) &nbsp;｜&nbsp; [🖼️ 查看高清日签](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png)
+
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png" alt="每日一句 (2027-01-02)" width="240" />
+</td>
+</tr>
+</table>
+
+#### 💬 每日一言 `诗词`
+
+> 「 千年后，锦城相吊，遇草堂翁。 」
+>
+> <p align="right">—— 王质 · 《八声甘州·读诸葛武侯传》</p>
+
+#### 📜 每日诗词 &nbsp;`#白天`
+
+**《初夏即事》** · 〔宋代〕王安石
+
+✨ **名句摘录**：「 *晴日暖风生麦气，绿阴幽草胜花时。* 」
+
+> 石梁茅屋有弯碕，流水溅溅度两陂。  
+> 晴日暖风生麦气，绿阴幽草胜花时。  
+
+---
 
 ### 🗓️ 2027-01-01 · 星期五 · 丙午马年 冬月廿四 &nbsp;`🎉 元旦`
 
